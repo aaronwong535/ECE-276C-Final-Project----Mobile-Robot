@@ -1,0 +1,359 @@
+{
+ "config": "F",
+ "seed": 0,
+ "layout": 0,
+ "step_hz": 50.0,
+ "n_dishes": 4,
+ "dishes_done": 3,
+ "success": false,
+ "cycle_time": 528.4600000013273,
+ "wall_time": 1120.0346641540527,
+ "collisions_agent": 0,
+ "collisions_robot_moving": 0,
+ "collisions_static": 0,
+ "min_sep": {
+  "adult": 0.12307941180598725,
+  "adult_seated": 3.845296445862836,
+  "dog": 0.37250266423241307,
+  "cat": 0.11932091584705404,
+  "vacuum": 0.021602309850252882
+ },
+ "intrusion_time": {
+  "vacuum": 43.96999999999982,
+  "adult": 146.9700000000113,
+  "cat": 12.719999999999773,
+  "dog": 7.619999999999882
+ },
+ "stops": 646,
+ "stop_time": 94.25999999999839,
+ "wait_time": 52.5,
+ "replans": 61,
+ "plan_calls": 186,
+ "plan_time": 329.01152181625366,
+ "fallbacks": 116,
+ "plan_fail": 156,
+ "tilt_max": 13.831901657447187,
+ "slosh_max": 9.574678202668697,
+ "spills": 1,
+ "place_err_mean": 0.012564236160884194,
+ "place_err_max": 0.027007719145244233,
+ "place_force_max": 204.86733003155177,
+ "tcp_err_acc_rms": 0.0014519531525721587,
+ "tcp_err_acc_max": 0.0026696042156726307,
+ "tcp_err_rms": 0.005362944873421072,
+ "base_travel": 56.46562647314399,
+ "arm_travel": 57.24800889911626,
+ "wrist_flips": 8,
+ "gp_evals": 26432,
+ "grasp_fail": 0,
+ "taskplan": {
+  "poses": [
+   "W",
+   "E",
+   "E",
+   "N"
+  ],
+  "slots": [
+   0,
+   5,
+   4,
+   2
+  ],
+  "order": [
+   0,
+   3,
+   2,
+   1
+  ],
+  "table_cost": 116.97253983271762,
+  "rack_cost": 30.883279883078444,
+  "stats": {
+   "table": {
+    "n": 20,
+    "p_opt": 0.39497766908456877,
+    "p_opt_uniform": 0.000244140625,
+    "approx": 0.8869958310986433,
+    "gap": 0.0
+   },
+   "rack": {
+    "n": 24,
+    "p_opt": 0.04019444607107775,
+    "p_opt_uniform": 0.0007716049382716049,
+    "approx": 0.9279620627470898,
+    "gap": 0.0
+   },
+   "blocking_pairs": 0,
+   "poses_used": 3
+  },
+  "compute_s": 3.6292762756347656
+ },
+ "ik_stats": [
+  {
+   "method": "qaoa",
+   "n": 24,
+   "exact": 23.328551546443585,
+   "p_opt": 0.005166488716013465,
+   "p_opt_uniform": 0.000244140625,
+   "best": 23.328551546443585,
+   "approx": 0.6232527809559631,
+   "travel": 7.582473113704206,
+   "flips": 1,
+   "wrist_wrap": 0.5134882171624178
+  },
+  {
+   "method": "qaoa",
+   "n": 24,
+   "exact": 22.142872656352463,
+   "p_opt": 0.005538951577292949,
+   "p_opt_uniform": 0.000244140625,
+   "best": 22.142872656352463,
+   "approx": 0.7178778662043285,
+   "travel": 5.81565491082266,
+   "flips": 0,
+   "wrist_wrap": 0.050833820139876806
+  },
+  {
+   "method": "qaoa",
+   "n": 22,
+   "exact": 28.99148958994318,
+   "p_opt": 0.00807172545101476,
+   "p_opt_uniform": 0.00043402777777777775,
+   "best": 28.99148958994318,
+   "approx": 0.6780949005430352,
+   "travel": 6.408829364074483,
+   "flips": 0,
+   "wrist_wrap": 1.5897531208745521
+  },
+  {
+   "method": "qaoa",
+   "n": 24,
+   "exact": 25.47739426373746,
+   "p_opt": 0.0003781697500408408,
+   "p_opt_uniform": 0.000244140625,
+   "best": 45.69689572040305,
+   "approx": 0.528014393965222,
+   "travel": 7.160178369712741,
+   "flips": 1,
+   "wrist_wrap": 2.545128188240279
+  },
+  {
+   "method": "qaoa",
+   "n": 24,
+   "exact": 43.328551546443585,
+   "p_opt": 0.0032221272279707334,
+   "p_opt_uniform": 0.000244140625,
+   "best": 43.328551546443585,
+   "approx": 0.6698194435176495,
+   "travel": 7.582473113704206,
+   "flips": 1,
+   "wrist_wrap": 0.5134882171624178
+  },
+  {
+   "method": "qaoa",
+   "n": 23,
+   "exact": 64.92027508164348,
+   "p_opt": 0.0138668780564967,
+   "p_opt_uniform": 0.0003255208333333333,
+   "best": 64.92027508164348,
+   "approx": 0.6689609044081063,
+   "travel": 8.22125649434589,
+   "flips": 2,
+   "wrist_wrap": 1.7090097201582588
+  },
+  {
+   "method": "qaoa",
+   "n": 23,
+   "exact": 64.92027508164348,
+   "p_opt": 0.0138668780564967,
+   "p_opt_uniform": 0.0003255208333333333,
+   "best": 64.92027508164348,
+   "approx": 0.6689609044081063,
+   "travel": 8.22125649434589,
+   "flips": 2,
+   "wrist_wrap": 1.7090097201582588
+  },
+  {
+   "method": "qaoa",
+   "n": 17,
+   "exact": 47.91965585963037,
+   "p_opt": 0.006713167654178553,
+   "p_opt_uniform": 0.00390625,
+   "best": 48.90417479800294,
+   "approx": 0.4840489381175818,
+   "travel": 7.0984802798003885,
+   "flips": 1,
+   "wrist_wrap": 0.5131504564469225
+  }
+ ],
+ "events": [
+  [
+   0.0,
+   "dish 0 (bowl, 0.69 kg) from pose W -> slot 0"
+  ],
+  [
+   120.3,
+   "nav ended FAILED goal (err 3.515 m)"
+  ],
+  [
+   120.3,
+   "navigation to the table failed"
+  ],
+  [
+   120.3,
+   "dish 0: will retry later"
+  ],
+  [
+   120.3,
+   "dish 3 (plate, 0.75 kg) from pose N -> slot 2"
+  ],
+  [
+   180.1,
+   "placed dish 3 (plate) err 0.4 cm tilt 0.0 deg peak force 0.0 N OK"
+  ],
+  [
+   190.22,
+   "dish 2 (deepbowl, 1.28 kg) from pose E -> slot 4"
+  ],
+  [
+   234.73,
+   "spill: tilt 10.0 deg, slosh 0.0 deg (phase align)"
+  ],
+  [
+   240.08,
+   "placed dish 2 (deepbowl) err 2.7 cm tilt 0.0 deg peak force 204.9 N OK"
+  ],
+  [
+   248.6,
+   "dish 1 (cup, 0.36 kg) from pose E -> slot 5"
+  ],
+  [
+   267.42,
+   "arm planning failed (carry): start valid True, goal valid True, clearance [0.099, 0.099], static [0.099, 0.099], self [0.186, 0.178], tilt [0.0, 0.0]"
+  ],
+  [
+   267.42,
+   "retrying C with another IK solution"
+  ],
+  [
+   268.92,
+   "arm planning failed (carry): start valid True, goal valid True, clearance [0.099, 0.099], static [0.099, 0.099], self [0.186, 0.184], tilt [0.0, 0.0]"
+  ],
+  [
+   268.92,
+   "retrying C with another IK solution"
+  ],
+  [
+   270.42,
+   "arm planning failed (carry): start valid True, goal valid True, clearance [0.099, 0.099], static [0.099, 0.099], self [0.186, 0.145], tilt [0.0, 0.0]"
+  ],
+  [
+   270.42,
+   "carry path failed: lifting higher and replanning"
+  ],
+  [
+   274.0,
+   "arm planning failed (carry): start valid True, goal valid True, clearance [0.099, 0.099], static [0.099, 0.099], self [0.161, 0.178], tilt [0.0, 0.0]"
+  ],
+  [
+   274.0,
+   "retrying C with another IK solution"
+  ],
+  [
+   275.5,
+   "arm planning failed (carry): start valid True, goal valid True, clearance [0.099, 0.099], static [0.099, 0.099], self [0.161, 0.184], tilt [0.0, 0.0]"
+  ],
+  [
+   275.5,
+   "retrying C with another IK solution"
+  ],
+  [
+   277.0,
+   "arm planning failed (carry): start valid True, goal valid True, clearance [0.099, 0.099], static [0.099, 0.099], self [0.161, 0.145], tilt [0.0, 0.0]"
+  ],
+  [
+   277.0,
+   "carrying-arm path to carry pose failed: setting the dish back down"
+  ],
+  [
+   283.22,
+   "dish 1: will retry later"
+  ],
+  [
+   288.94,
+   "dish 0 (bowl, 0.69 kg) from pose W -> slot 0"
+  ],
+  [
+   298.94,
+   "base planning failed; agents near start/goal: none"
+  ],
+  [
+   298.94,
+   "navigation to the table failed"
+  ],
+  [
+   298.94,
+   "dish 0: blocked where the robot stands, waiting 10 s"
+  ],
+  [
+   308.94,
+   "pose W occupied by a person -> using S"
+  ],
+  [
+   308.94,
+   "dish 0 (bowl, 0.69 kg) from pose S -> slot 0"
+  ],
+  [
+   318.94,
+   "base planning failed; agents near start/goal: none"
+  ],
+  [
+   318.94,
+   "pose W occupied by a person -> using S"
+  ],
+  [
+   318.94,
+   "navigation to the table failed"
+  ],
+  [
+   318.94,
+   "dish 0: blocked where the robot stands, waiting 10 s"
+  ],
+  [
+   328.94,
+   "pose W occupied by a person -> using S"
+  ],
+  [
+   328.94,
+   "dish 0 (bowl, 0.69 kg) from pose S -> slot 0"
+  ],
+  [
+   338.94,
+   "base planning failed; agents near start/goal: none"
+  ],
+  [
+   476.98,
+   "placed dish 0 (bowl) err 0.7 cm tilt 0.0 deg peak force 0.0 N OK"
+  ],
+  [
+   483.0,
+   "dish 1 (cup, 0.36 kg) from pose N -> slot 5"
+  ],
+  [
+   507.2,
+   "arm planning failed (carry): start valid True, goal valid True, clearance [0.116, 0.117], static [0.116, 0.119], self [0.202, 0.117], tilt [0.0, 0.0]"
+  ],
+  [
+   507.2,
+   "carry path failed: lifting higher and replanning"
+  ],
+  [
+   516.71,
+   "arm planning failed (carry): start valid True, goal valid True, clearance [0.119, 0.117], static [0.119, 0.119], self [0.197, 0.117], tilt [0.0, 0.0]"
+  ],
+  [
+   516.71,
+   "carrying-arm path to carry pose failed: setting the dish back down"
+  ]
+ ],
+ "wall_total": 1121.7487535476685
+}

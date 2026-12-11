@@ -1,0 +1,245 @@
+{
+ "config": "F",
+ "seed": 0,
+ "layout": 3,
+ "step_hz": 100.0,
+ "n_dishes": 4,
+ "dishes_done": 4,
+ "success": true,
+ "cycle_time": 437.53000000136103,
+ "wall_time": 562.2763619422913,
+ "collisions_agent": 3,
+ "collisions_robot_moving": 1,
+ "collisions_static": 6,
+ "min_sep": {
+  "adult": 0.11503411307630984,
+  "adult_seated": 0.5474976196702098,
+  "child": -0.4252755278132795,
+  "dog": 0.35695146428596636,
+  "cat": -0.044714579122370604,
+  "vacuum": 0.26397238693753566
+ },
+ "intrusion_time": {
+  "vacuum": 1.9900000000000015,
+  "adult": 31.78000000000217,
+  "cat": 8.109999999999872,
+  "child": 17.930000000000003,
+  "dog": 7.659999999999881
+ },
+ "stops": 394,
+ "stop_time": 18.920000000000158,
+ "wait_time": 36.0,
+ "replans": 15,
+ "plan_calls": 114,
+ "plan_time": 80.08472347259521,
+ "fallbacks": 61,
+ "plan_fail": 85,
+ "tilt_max": 89.84607016696724,
+ "slosh_max": 3.9251715909567864,
+ "spills": 1,
+ "place_err_mean": 0.006988799646509033,
+ "place_err_max": 0.009587184935850169,
+ "place_force_max": 88.36546813543387,
+ "tcp_err_acc_rms": 0.0010922466626789508,
+ "tcp_err_acc_max": 0.002528515124937243,
+ "tcp_err_rms": 0.004352059003266947,
+ "base_travel": 48.31058893242844,
+ "arm_travel": 61.19542481498998,
+ "wrist_flips": 2,
+ "gp_evals": 43490,
+ "grasp_fail": 0,
+ "taskplan": {
+  "poses": [
+   "E",
+   "N",
+   "N",
+   "E"
+  ],
+  "slots": [
+   4,
+   5,
+   2,
+   0
+  ],
+  "order": [
+   3,
+   2,
+   0,
+   1
+  ],
+  "table_cost": 110.55377039998956,
+  "rack_cost": 31.232754567518004,
+  "stats": {
+   "table": {
+    "n": 20,
+    "p_opt": 0.03107838658553668,
+    "p_opt_uniform": 0.000244140625,
+    "approx": 0.9531177537004647,
+    "gap": 0.0
+   },
+   "rack": {
+    "n": 24,
+    "p_opt": 0.020971409371753562,
+    "p_opt_uniform": 0.0015432098765432098,
+    "approx": 0.9602772292300676,
+    "gap": 0.0
+   },
+   "blocking_pairs": 1,
+   "poses_used": 2
+  },
+  "compute_s": 2.458672285079956
+ },
+ "ik_stats": [
+  {
+   "method": "qaoa",
+   "n": 24,
+   "exact": 26.069493467282218,
+   "p_opt": 0.004589921598016109,
+   "p_opt_uniform": 0.000244140625,
+   "best": 26.069493467282218,
+   "approx": 0.6589302843785382,
+   "travel": 7.747878679205355,
+   "flips": 1,
+   "wrist_wrap": 0.5317176730667481
+  },
+  {
+   "method": "qaoa",
+   "n": 24,
+   "exact": 21.89062749625567,
+   "p_opt": 0.004279170907675928,
+   "p_opt_uniform": 0.000244140625,
+   "best": 21.89062749625567,
+   "approx": 0.7174208868625368,
+   "travel": 5.548355386621086,
+   "flips": 0,
+   "wrist_wrap": 0.029530892468502046
+  },
+  {
+   "method": "qaoa",
+   "n": 16,
+   "exact": 27.025776710288334,
+   "p_opt": 0.05967262970263196,
+   "p_opt_uniform": 0.0078125,
+   "best": 27.025776710288334,
+   "approx": 0.6840039973589085,
+   "travel": 6.752486698436503,
+   "flips": 0,
+   "wrist_wrap": 2.9964237131787224
+  },
+  {
+   "method": "qaoa",
+   "n": 24,
+   "exact": 25.860569583507708,
+   "p_opt": 0.00030906999663936314,
+   "p_opt_uniform": 0.000244140625,
+   "best": 44.35163224083446,
+   "approx": 0.581449950477295,
+   "travel": 7.648863619366917,
+   "flips": 1,
+   "wrist_wrap": 1.567373508460954
+  }
+ ],
+ "events": [
+  [
+   0.0,
+   "dish 3 (plate, 0.62 kg) from pose E -> slot 0"
+  ],
+  [
+   45.99,
+   "CONTACT with cat (cat), base speed 0.00 m/s, TCP speed 0.00 m/s"
+  ],
+  [
+   121.58,
+   "placed dish 3 (plate) err 0.7 cm tilt 0.0 deg peak force 0.0 N OK"
+  ],
+  [
+   128.85,
+   "dish 2 (plate, 0.53 kg) from pose N -> slot 2"
+  ],
+  [
+   158.72,
+   "CONTACT with child (child), base speed 0.00 m/s, TCP speed 0.16 m/s"
+  ],
+  [
+   167.42,
+   "base touches furniture at [2.85, 4.81, 3.07] during nav_carry (cmd [0.0, 0.12, -0.4])"
+  ],
+  [
+   171.04,
+   "CONTACT with child (child), base speed 0.00 m/s, TCP speed 0.00 m/s"
+  ],
+  [
+   179.25,
+   "base touches furniture at [2.93, 4.85, -0.26] during nav_carry (cmd [0.01, 0.01, -0.4])"
+  ],
+  [
+   182.91,
+   "base touches furniture at [2.98, 4.86, -1.73] during nav_carry (cmd [0.02, 0.07, -0.4])"
+  ],
+  [
+   226.43,
+   "placed dish 2 (plate) err 1.0 cm tilt 9.9 deg peak force 88.4 N OK"
+  ],
+  [
+   235.91,
+   "pose E occupied by a person -> using S"
+  ],
+  [
+   235.91,
+   "dish 0 (bowl, 0.56 kg) from pose S -> slot 4"
+  ],
+  [
+   245.91,
+   "base planning failed; agents near start/goal: none"
+  ],
+  [
+   254.53,
+   "base touches furniture at [3.72, 3.35, 3.19] during nav (cmd [-0.05, 0.07, -0.06])"
+  ],
+  [
+   302.74,
+   "placed dish 0 (bowl) err 0.8 cm tilt 0.0 deg peak force 14.5 N OK"
+  ],
+  [
+   313.61,
+   "pose N occupied by a person -> using W"
+  ],
+  [
+   313.61,
+   "dish 1 (cup, 0.38 kg) from pose W -> slot 5"
+  ],
+  [
+   326.11,
+   "base touches furniture at [3.85, 4.29, 1.02] during nav (cmd [-0.16, 0.1, -0.1])"
+  ],
+  [
+   343.99,
+   "base touches furniture at [1.49, 3.39, -0.0] during nav (cmd [0.08, 0.03, 0.01])"
+  ],
+  [
+   361.96,
+   "spill: tilt 10.1 deg, slosh 0.0 deg (phase arm_carry)"
+  ],
+  [
+   379.0,
+   "base planning failed; agents near start/goal: none"
+  ],
+  [
+   379.0,
+   "navigation to the dishwasher blocked, retry 1"
+  ],
+  [
+   389.0,
+   "base planning failed; agents near start/goal: person_C(adult) 0.50 m, child(child) 1.02 m"
+  ],
+  [
+   389.0,
+   "navigation to the dishwasher blocked, retry 2"
+  ],
+  [
+   432.18,
+   "placed dish 1 (cup) err 0.4 cm tilt 0.0 deg peak force 0.0 N OK"
+  ]
+ ],
+ "wall_total": 563.2247867584229
+}

@@ -1,0 +1,367 @@
+{
+ "config": "N",
+ "seed": 0,
+ "layout": 3,
+ "step_hz": 50.0,
+ "n_dishes": 4,
+ "dishes_done": 3,
+ "success": false,
+ "cycle_time": 595.3779999997449,
+ "wall_time": 733.2098808288574,
+ "collisions_agent": 5,
+ "collisions_robot_moving": 1,
+ "collisions_static": 7,
+ "min_sep": {
+  "adult": -0.1836010198605224,
+  "adult_seated": 0.9495835307912989,
+  "child": -0.09275004326891387,
+  "dog": 0.31505170735415855,
+  "cat": -0.1209627013792193,
+  "vacuum": 0.26397238693753566
+ },
+ "intrusion_time": {
+  "vacuum": 1.7400000000000013,
+  "adult": 66.33999999999703,
+  "cat": 2.5899999999999888,
+  "dog": 25.360000000001165,
+  "child": 13.82999999999975
+ },
+ "stops": 363,
+ "stop_time": 36.06000000000004,
+ "wait_time": 94.0,
+ "replans": 34,
+ "plan_calls": 217,
+ "plan_time": 446.189266204834,
+ "fallbacks": 114,
+ "plan_fail": 190,
+ "tilt_max": 9.517880450178405,
+ "slosh_max": 0.0002632480061958391,
+ "spills": 0,
+ "place_err_mean": 0.011551074531528023,
+ "place_err_max": 0.02426431076481161,
+ "place_force_max": 109.02279247018897,
+ "tcp_err_acc_rms": 0.0013056051907002384,
+ "tcp_err_acc_max": 0.0019428517380678779,
+ "tcp_err_rms": 0.003524375476258905,
+ "base_travel": 40.45234380147717,
+ "arm_travel": 49.267004677025426,
+ "wrist_flips": 4,
+ "gp_evals": 0,
+ "grasp_fail": 0,
+ "taskplan": {
+  "poses": [
+   "E",
+   "N",
+   "N",
+   "E"
+  ],
+  "slots": [
+   3,
+   1,
+   2,
+   0
+  ],
+  "order": [
+   3,
+   1,
+   2,
+   0
+  ],
+  "table_cost": 110.55377039998956,
+  "rack_cost": 35.628636890438585,
+  "stats": {
+   "blocking_pairs": 1,
+   "poses_used": 2
+  },
+  "compute_s": 0.8464682102203369
+ },
+ "ik_stats": [
+  {
+   "method": "nearest",
+   "travel": 6.839738521567243,
+   "flips": 0,
+   "wrist_wrap": 0.14636266962720867
+  },
+  {
+   "method": "nearest",
+   "travel": 6.003796657236279,
+   "flips": 0,
+   "wrist_wrap": 0.051401637854320725
+  },
+  {
+   "method": "nearest",
+   "travel": 5.548355386621086,
+   "flips": 0,
+   "wrist_wrap": 0.029530892468502046
+  },
+  {
+   "method": "nearest",
+   "travel": 6.731368540052953,
+   "flips": 0,
+   "wrist_wrap": 1.5993533163007836
+  },
+  {
+   "method": "nearest",
+   "travel": 9.595326566939388,
+   "flips": 4,
+   "wrist_wrap": 0.04267290529602974
+  },
+  {
+   "method": "nearest",
+   "travel": 5.548355386621086,
+   "flips": 0,
+   "wrist_wrap": 0.029530892468502046
+  },
+  {
+   "method": "nearest",
+   "travel": 7.175280586077711,
+   "flips": 0,
+   "wrist_wrap": 0.031092495060433212
+  },
+  {
+   "method": "nearest",
+   "travel": 7.175280586077711,
+   "flips": 0,
+   "wrist_wrap": 0.031092495060433212
+  }
+ ],
+ "events": [
+  [
+   0.0,
+   "dish 3 (plate, 0.62 kg) from pose E -> slot 0"
+  ],
+  [
+   28.83,
+   "base touches furniture at [5.29, 3.83, -2.9] during nav (cmd [-0.44, -0.09, 0.06])"
+  ],
+  [
+   30.41,
+   "CONTACT with person_A (adult), base speed 0.00 m/s, TCP speed 0.00 m/s"
+  ],
+  [
+   54.1,
+   "CONTACT with cat (cat), base speed 0.00 m/s, TCP speed 0.14 m/s"
+  ],
+  [
+   86.58,
+   "placed dish 3 (plate) err 0.5 cm tilt 0.0 deg peak force 0.0 N OK"
+  ],
+  [
+   92.62,
+   "dish 1: every reachable pose occupied by people, deferred"
+  ],
+  [
+   92.62,
+   "pose N occupied by a person -> using S"
+  ],
+  [
+   92.62,
+   "dish 2 (plate, 0.53 kg) from pose S -> slot 2"
+  ],
+  [
+   102.66,
+   "base planning failed; agents near start/goal: person_C(adult) 1.19 m"
+  ],
+  [
+   112.7,
+   "base planning failed; agents near start/goal: person_C(adult) 1.20 m"
+  ],
+  [
+   112.7,
+   "navigation to the table failed"
+  ],
+  [
+   112.7,
+   "dish 2: blocked where the robot stands, waiting 10 s"
+  ],
+  [
+   122.7,
+   "dish 2 (plate, 0.53 kg) from pose N -> slot 2"
+  ],
+  [
+   132.72,
+   "base planning failed; agents near start/goal: child(child) 0.44 m, dog(dog) 1.04 m"
+  ],
+  [
+   132.72,
+   "pose N occupied by a person -> using S"
+  ],
+  [
+   136.75,
+   "base touches furniture at [4.98, 3.85, 1.41] during nav (cmd [-0.21, -0.4, -0.08])"
+  ],
+  [
+   216.68,
+   "CONTACT with child (child), base speed 0.00 m/s, TCP speed 0.00 m/s"
+  ],
+  [
+   222.93,
+   "base touches furniture at [4.91, 3.86, 1.36] during nav (cmd [-0.02, -0.28, 0.02])"
+  ],
+  [
+   255.02,
+   "nav ended FAILED goal (err 2.559 m)"
+  ],
+  [
+   255.02,
+   "navigation to the table failed"
+  ],
+  [
+   255.02,
+   "dish 2: will retry later"
+  ],
+  [
+   255.02,
+   "pose E occupied by a person -> using S"
+  ],
+  [
+   255.02,
+   "dish 0 (bowl, 0.56 kg) from pose S -> slot 3"
+  ],
+  [
+   265.02,
+   "base planning failed; agents near start/goal: none"
+  ],
+  [
+   332.64,
+   "placed dish 0 (bowl) err 2.4 cm tilt 0.0 deg peak force 109.0 N OK"
+  ],
+  [
+   341.42,
+   "dish 1 (cup, 0.38 kg) from pose N -> slot 1"
+  ],
+  [
+   348.36,
+   "base touches furniture at [3.29, 4.86, -0.76] during nav (cmd [-0.34, 0.06, -0.4])"
+  ],
+  [
+   378.84,
+   "base touches furniture at [3.85, 4.08, -0.81] during nav (cmd [-0.43, 0.06, -0.26])"
+  ],
+  [
+   434.4,
+   "base touches furniture at [3.9, 4.19, -0.94] during nav (cmd [-0.1, 0.24, -0.18])"
+  ],
+  [
+   436.58,
+   "CONTACT with person_A (adult), base speed 0.00 m/s, TCP speed 0.00 m/s"
+  ],
+  [
+   440.33,
+   "base touches furniture at [3.72, 4.75, -1.37] during nav (cmd [-0.2, 0.01, -0.0])"
+  ],
+  [
+   461.1,
+   "arm planning failed (carry): start valid True, goal valid True, clearance [0.112, 0.111], static [0.112, 0.12], self [0.208, 0.111], tilt [0.0, 0.0]"
+  ],
+  [
+   461.1,
+   "retrying C with another IK solution"
+  ],
+  [
+   462.6,
+   "arm planning failed (carry): start valid True, goal valid True, clearance [0.112, 0.12], static [0.112, 0.12], self [0.208, 0.152], tilt [0.0, 0.0]"
+  ],
+  [
+   462.6,
+   "retrying C with another IK solution"
+  ],
+  [
+   464.1,
+   "arm planning failed (carry): start valid True, goal valid True, clearance [0.112, 0.108], static [0.112, 0.12], self [0.208, 0.108], tilt [0.0, 0.0]"
+  ],
+  [
+   464.1,
+   "retrying C with another IK solution"
+  ],
+  [
+   465.6,
+   "arm planning failed (carry): start valid True, goal valid True, clearance [0.112, 0.12], static [0.112, 0.12], self [0.208, 0.137], tilt [0.0, 0.0]"
+  ],
+  [
+   465.6,
+   "carry path failed: lifting higher and replanning"
+  ],
+  [
+   468.04,
+   "CONTACT with child (child), base speed 0.00 m/s, TCP speed 0.00 m/s"
+  ],
+  [
+   475.1,
+   "arm planning failed (carry): start valid True, goal valid True, clearance [0.118, 0.111], static [0.118, 0.12], self [0.203, 0.111], tilt [0.0, 0.0]"
+  ],
+  [
+   475.1,
+   "retrying C with another IK solution"
+  ],
+  [
+   476.6,
+   "arm planning failed (carry): start valid True, goal valid True, clearance [0.118, 0.12], static [0.118, 0.12], self [0.203, 0.152], tilt [0.0, 0.0]"
+  ],
+  [
+   476.6,
+   "retrying C with another IK solution"
+  ],
+  [
+   478.1,
+   "arm planning failed (carry): start valid True, goal valid True, clearance [0.118, 0.108], static [0.118, 0.12], self [0.203, 0.108], tilt [0.0, 0.0]"
+  ],
+  [
+   478.1,
+   "retrying C with another IK solution"
+  ],
+  [
+   479.6,
+   "arm planning failed (carry): start valid True, goal valid True, clearance [0.118, 0.12], static [0.118, 0.12], self [0.203, 0.137], tilt [0.0, 0.0]"
+  ],
+  [
+   479.6,
+   "carrying-arm path to carry pose failed: setting the dish back down"
+  ],
+  [
+   485.64,
+   "dish 1: will retry later"
+  ],
+  [
+   491.06,
+   "dish 2 (plate, 0.53 kg) from pose N -> slot 2"
+  ],
+  [
+   544.2,
+   "placed dish 2 (plate) err 0.5 cm tilt 0.0 deg peak force 3.2 N OK"
+  ],
+  [
+   553.28,
+   "dish 1: every reachable pose occupied by people, deferred"
+  ],
+  [
+   558.28,
+   "dish 1 (cup, 0.38 kg) from pose W -> slot 1"
+  ],
+  [
+   568.32,
+   "base planning failed; agents near start/goal: person_C(adult) 0.43 m, child(child) 1.13 m"
+  ],
+  [
+   568.32,
+   "navigation to the table failed"
+  ],
+  [
+   568.32,
+   "dish 1: blocked where the robot stands, waiting 10 s"
+  ],
+  [
+   585.34,
+   "dish 1 (cup, 0.38 kg) from pose W -> slot 1"
+  ],
+  [
+   595.38,
+   "base planning failed; agents near start/goal: none"
+  ],
+  [
+   595.38,
+   "navigation to the table failed"
+  ]
+ ],
+ "wall_total": 734.1266281604767
+}

@@ -1,0 +1,322 @@
+[
+ {
+  "workload": "residual GP, exact kernel vector (6 joints x 250 support points)",
+  "rep_delay": "default rep_delay 250 us",
+  "device": "dedicated QPU (no queue)",
+  "circuits": 1500,
+  "shots": 200,
+  "qpu_execution_s": 75.0,
+  "latency_s": 76.0,
+  "fits": {
+   "100 Hz": false,
+   "50 Hz": false,
+   "25 Hz": false,
+   "one dish trip (~60 s)": false,
+   "one table layout (offline)": true
+  }
+ },
+ {
+  "workload": "residual GP, exact kernel vector (6 joints x 250 support points)",
+  "rep_delay": "default rep_delay 250 us",
+  "device": "cloud, shared (Open Plan)",
+  "circuits": 1500,
+  "shots": 200,
+  "qpu_execution_s": 75.0,
+  "latency_s": 85.0,
+  "fits": {
+   "100 Hz": false,
+   "50 Hz": false,
+   "25 Hz": false,
+   "one dish trip (~60 s)": false,
+   "one table layout (offline)": true
+  }
+ },
+ {
+  "workload": "residual GP, exact kernel vector (6 joints x 250 support points)",
+  "rep_delay": "short rep_delay 50 us",
+  "device": "dedicated QPU (no queue)",
+  "circuits": 1500,
+  "shots": 200,
+  "qpu_execution_s": 15.0,
+  "latency_s": 16.0,
+  "fits": {
+   "100 Hz": false,
+   "50 Hz": false,
+   "25 Hz": false,
+   "one dish trip (~60 s)": true,
+   "one table layout (offline)": true
+  }
+ },
+ {
+  "workload": "residual GP, exact kernel vector (6 joints x 250 support points)",
+  "rep_delay": "short rep_delay 50 us",
+  "device": "cloud, shared (Open Plan)",
+  "circuits": 1500,
+  "shots": 200,
+  "qpu_execution_s": 15.0,
+  "latency_s": 25.0,
+  "fits": {
+   "100 Hz": false,
+   "50 Hz": false,
+   "25 Hz": false,
+   "one dish trip (~60 s)": true,
+   "one table layout (offline)": true
+  }
+ },
+ {
+  "workload": "residual GP, Nystrom with 16 inducing points per joint",
+  "rep_delay": "default rep_delay 250 us",
+  "device": "dedicated QPU (no queue)",
+  "circuits": 96,
+  "shots": 200,
+  "qpu_execution_s": 4.8,
+  "latency_s": 5.8,
+  "fits": {
+   "100 Hz": false,
+   "50 Hz": false,
+   "25 Hz": false,
+   "one dish trip (~60 s)": true,
+   "one table layout (offline)": true
+  }
+ },
+ {
+  "workload": "residual GP, Nystrom with 16 inducing points per joint",
+  "rep_delay": "default rep_delay 250 us",
+  "device": "cloud, shared (Open Plan)",
+  "circuits": 96,
+  "shots": 200,
+  "qpu_execution_s": 4.8,
+  "latency_s": 14.8,
+  "fits": {
+   "100 Hz": false,
+   "50 Hz": false,
+   "25 Hz": false,
+   "one dish trip (~60 s)": true,
+   "one table layout (offline)": true
+  }
+ },
+ {
+  "workload": "residual GP, Nystrom with 16 inducing points per joint",
+  "rep_delay": "short rep_delay 50 us",
+  "device": "dedicated QPU (no queue)",
+  "circuits": 96,
+  "shots": 200,
+  "qpu_execution_s": 0.9600000000000001,
+  "latency_s": 1.96,
+  "fits": {
+   "100 Hz": false,
+   "50 Hz": false,
+   "25 Hz": false,
+   "one dish trip (~60 s)": true,
+   "one table layout (offline)": true
+  }
+ },
+ {
+  "workload": "residual GP, Nystrom with 16 inducing points per joint",
+  "rep_delay": "short rep_delay 50 us",
+  "device": "cloud, shared (Open Plan)",
+  "circuits": 96,
+  "shots": 200,
+  "qpu_execution_s": 0.9600000000000001,
+  "latency_s": 10.96,
+  "fits": {
+   "100 Hz": false,
+   "50 Hz": false,
+   "25 Hz": false,
+   "one dish trip (~60 s)": true,
+   "one table layout (offline)": true
+  }
+ },
+ {
+  "workload": "VQC impedance policy (1 circuit, <Z> on 2 qubits)",
+  "rep_delay": "default rep_delay 250 us",
+  "device": "dedicated QPU (no queue)",
+  "circuits": 1,
+  "shots": 200,
+  "qpu_execution_s": 0.05,
+  "latency_s": 1.05,
+  "fits": {
+   "100 Hz": false,
+   "50 Hz": false,
+   "25 Hz": false,
+   "one dish trip (~60 s)": true,
+   "one table layout (offline)": true
+  }
+ },
+ {
+  "workload": "VQC impedance policy (1 circuit, <Z> on 2 qubits)",
+  "rep_delay": "default rep_delay 250 us",
+  "device": "cloud, shared (Open Plan)",
+  "circuits": 1,
+  "shots": 200,
+  "qpu_execution_s": 0.05,
+  "latency_s": 10.05,
+  "fits": {
+   "100 Hz": false,
+   "50 Hz": false,
+   "25 Hz": false,
+   "one dish trip (~60 s)": true,
+   "one table layout (offline)": true
+  }
+ },
+ {
+  "workload": "VQC impedance policy (1 circuit, <Z> on 2 qubits)",
+  "rep_delay": "short rep_delay 50 us",
+  "device": "dedicated QPU (no queue)",
+  "circuits": 1,
+  "shots": 200,
+  "qpu_execution_s": 0.01,
+  "latency_s": 1.01,
+  "fits": {
+   "100 Hz": false,
+   "50 Hz": false,
+   "25 Hz": false,
+   "one dish trip (~60 s)": true,
+   "one table layout (offline)": true
+  }
+ },
+ {
+  "workload": "VQC impedance policy (1 circuit, <Z> on 2 qubits)",
+  "rep_delay": "short rep_delay 50 us",
+  "device": "cloud, shared (Open Plan)",
+  "circuits": 1,
+  "shots": 200,
+  "qpu_execution_s": 0.01,
+  "latency_s": 10.01,
+  "fits": {
+   "100 Hz": false,
+   "50 Hz": false,
+   "25 Hz": false,
+   "one dish trip (~60 s)": true,
+   "one table layout (offline)": true
+  }
+ },
+ {
+  "workload": "IK-selection QAOA (1 circuit per dish, sampled)",
+  "rep_delay": "default rep_delay 250 us",
+  "device": "dedicated QPU (no queue)",
+  "circuits": 1,
+  "shots": 512,
+  "qpu_execution_s": 0.128,
+  "latency_s": 1.1280000000000001,
+  "fits": {
+   "100 Hz": false,
+   "50 Hz": false,
+   "25 Hz": false,
+   "one dish trip (~60 s)": true,
+   "one table layout (offline)": true
+  }
+ },
+ {
+  "workload": "IK-selection QAOA (1 circuit per dish, sampled)",
+  "rep_delay": "default rep_delay 250 us",
+  "device": "cloud, shared (Open Plan)",
+  "circuits": 1,
+  "shots": 512,
+  "qpu_execution_s": 0.128,
+  "latency_s": 10.128,
+  "fits": {
+   "100 Hz": false,
+   "50 Hz": false,
+   "25 Hz": false,
+   "one dish trip (~60 s)": true,
+   "one table layout (offline)": true
+  }
+ },
+ {
+  "workload": "IK-selection QAOA (1 circuit per dish, sampled)",
+  "rep_delay": "short rep_delay 50 us",
+  "device": "dedicated QPU (no queue)",
+  "circuits": 1,
+  "shots": 512,
+  "qpu_execution_s": 0.0256,
+  "latency_s": 1.0256,
+  "fits": {
+   "100 Hz": false,
+   "50 Hz": false,
+   "25 Hz": false,
+   "one dish trip (~60 s)": true,
+   "one table layout (offline)": true
+  }
+ },
+ {
+  "workload": "IK-selection QAOA (1 circuit per dish, sampled)",
+  "rep_delay": "short rep_delay 50 us",
+  "device": "cloud, shared (Open Plan)",
+  "circuits": 1,
+  "shots": 512,
+  "qpu_execution_s": 0.0256,
+  "latency_s": 10.0256,
+  "fits": {
+   "100 Hz": false,
+   "50 Hz": false,
+   "25 Hz": false,
+   "one dish trip (~60 s)": true,
+   "one table layout (offline)": true
+  }
+ },
+ {
+  "workload": "task-plan QAOA (2 circuits per table layout)",
+  "rep_delay": "default rep_delay 250 us",
+  "device": "dedicated QPU (no queue)",
+  "circuits": 2,
+  "shots": 1024,
+  "qpu_execution_s": 0.512,
+  "latency_s": 1.512,
+  "fits": {
+   "100 Hz": false,
+   "50 Hz": false,
+   "25 Hz": false,
+   "one dish trip (~60 s)": true,
+   "one table layout (offline)": true
+  }
+ },
+ {
+  "workload": "task-plan QAOA (2 circuits per table layout)",
+  "rep_delay": "default rep_delay 250 us",
+  "device": "cloud, shared (Open Plan)",
+  "circuits": 2,
+  "shots": 1024,
+  "qpu_execution_s": 0.512,
+  "latency_s": 10.512,
+  "fits": {
+   "100 Hz": false,
+   "50 Hz": false,
+   "25 Hz": false,
+   "one dish trip (~60 s)": true,
+   "one table layout (offline)": true
+  }
+ },
+ {
+  "workload": "task-plan QAOA (2 circuits per table layout)",
+  "rep_delay": "short rep_delay 50 us",
+  "device": "dedicated QPU (no queue)",
+  "circuits": 2,
+  "shots": 1024,
+  "qpu_execution_s": 0.1024,
+  "latency_s": 1.1024,
+  "fits": {
+   "100 Hz": false,
+   "50 Hz": false,
+   "25 Hz": false,
+   "one dish trip (~60 s)": true,
+   "one table layout (offline)": true
+  }
+ },
+ {
+  "workload": "task-plan QAOA (2 circuits per table layout)",
+  "rep_delay": "short rep_delay 50 us",
+  "device": "cloud, shared (Open Plan)",
+  "circuits": 2,
+  "shots": 1024,
+  "qpu_execution_s": 0.1024,
+  "latency_s": 10.1024,
+  "fits": {
+   "100 Hz": false,
+   "50 Hz": false,
+   "25 Hz": false,
+   "one dish trip (~60 s)": true,
+   "one table layout (offline)": true
+  }
+ }
+]

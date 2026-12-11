@@ -1,0 +1,444 @@
+{
+ "config": "Q1",
+ "seed": 0,
+ "layout": 1,
+ "step_hz": 50.0,
+ "n_dishes": 4,
+ "dishes_done": 2,
+ "success": false,
+ "cycle_time": 336.7200000008797,
+ "wall_time": 422.302814245224,
+ "collisions_agent": 1,
+ "collisions_robot_moving": 0,
+ "collisions_static": 0,
+ "min_sep": {
+  "adult": 0.17714920879904816,
+  "adult_seated": 0.223578302251646,
+  "dog": 0.26333009388074546,
+  "cat": -0.2048424942684417,
+  "vacuum": 0.053594743375613235
+ },
+ "intrusion_time": {
+  "adult_seated": 5.269999999999932,
+  "adult": 15.579999999999712,
+  "cat": 12.919999999999769,
+  "dog": 4.339999999999952,
+  "vacuum": 2.3799999999999932
+ },
+ "stops": 14,
+ "stop_time": 1.560000000000001,
+ "wait_time": 180.0,
+ "replans": 2,
+ "plan_calls": 245,
+ "plan_time": 29.78671145439148,
+ "fallbacks": 0,
+ "plan_fail": 233,
+ "tilt_max": 13.161683544546824,
+ "slosh_max": 0.0,
+ "spills": 1,
+ "place_err_mean": 0.011732843164576116,
+ "place_err_max": 0.01844100731313328,
+ "place_force_max": 202.77709151769307,
+ "tcp_err_acc_rms": 0.0014737363242811239,
+ "tcp_err_acc_max": 0.0025203946427128686,
+ "tcp_err_rms": 0.005444023315736951,
+ "base_travel": 22.033843701867802,
+ "arm_travel": 27.282821944433497,
+ "wrist_flips": 1,
+ "gp_evals": 0,
+ "grasp_fail": 0,
+ "taskplan": {
+  "poses": [
+   "N",
+   "S",
+   "E",
+   "S"
+  ],
+  "slots": [
+   0,
+   5,
+   4,
+   2
+  ],
+  "order": [
+   0,
+   3,
+   2,
+   1
+  ],
+  "table_cost": 138.22196816787516,
+  "rack_cost": 30.883279883078444,
+  "stats": {
+   "table": {
+    "n": 20,
+    "p_opt": 0.006241714651334249,
+    "p_opt_uniform": 0.000244140625,
+    "approx": 0.880506678682401,
+    "gap": 0.0
+   },
+   "rack": {
+    "n": 24,
+    "p_opt": 0.04019444607107775,
+    "p_opt_uniform": 0.0007716049382716049,
+    "approx": 0.9279620627470898,
+    "gap": 0.0
+   },
+   "blocking_pairs": 0,
+   "poses_used": 3
+  },
+  "compute_s": 4.290536642074585
+ },
+ "ik_stats": [
+  {
+   "method": "qaoa",
+   "n": 24,
+   "exact": 22.773458008405917,
+   "p_opt": 0.0034446220968570238,
+   "p_opt_uniform": 0.000244140625,
+   "best": 22.773458008405917,
+   "approx": 0.6622293991583691,
+   "travel": 7.309109041687136,
+   "flips": 1,
+   "wrist_wrap": 0.48577841639584984
+  },
+  {
+   "method": "qaoa",
+   "n": 24,
+   "exact": 23.659370673094912,
+   "p_opt": 0.004385420614373073,
+   "p_opt_uniform": 0.000244140625,
+   "best": 23.659370673094912,
+   "approx": 0.6286267981468484,
+   "travel": 6.750789156711405,
+   "flips": 0,
+   "wrist_wrap": 0.0204305814812904
+  },
+  {
+   "method": "qaoa",
+   "n": 24,
+   "exact": 23.659370673094912,
+   "p_opt": 0.004385420614373073,
+   "p_opt_uniform": 0.000244140625,
+   "best": 23.659370673094912,
+   "approx": 0.6286267981468484,
+   "travel": 6.750789156711405,
+   "flips": 0,
+   "wrist_wrap": 0.0204305814812904
+  },
+  {
+   "method": "qaoa",
+   "n": 24,
+   "exact": 23.659370673094912,
+   "p_opt": 0.004385420614373073,
+   "p_opt_uniform": 0.000244140625,
+   "best": 23.659370673094912,
+   "approx": 0.6286267981468484,
+   "travel": 6.750789156711405,
+   "flips": 0,
+   "wrist_wrap": 0.0204305814812904
+  },
+  {
+   "method": "qaoa",
+   "n": 24,
+   "exact": 23.659370673094912,
+   "p_opt": 0.004385420614373073,
+   "p_opt_uniform": 0.000244140625,
+   "best": 23.659370673094912,
+   "approx": 0.6286267981468484,
+   "travel": 6.750789156711405,
+   "flips": 0,
+   "wrist_wrap": 0.0204305814812904
+  },
+  {
+   "method": "qaoa",
+   "n": 24,
+   "exact": 23.659370673094912,
+   "p_opt": 0.004385420614373073,
+   "p_opt_uniform": 0.000244140625,
+   "best": 23.659370673094912,
+   "approx": 0.6286267981468484,
+   "travel": 6.750789156711405,
+   "flips": 0,
+   "wrist_wrap": 0.0204305814812904
+  },
+  {
+   "method": "qaoa",
+   "n": 24,
+   "exact": 23.659370673094912,
+   "p_opt": 0.004385420614373073,
+   "p_opt_uniform": 0.000244140625,
+   "best": 23.659370673094912,
+   "approx": 0.6286267981468484,
+   "travel": 6.750789156711405,
+   "flips": 0,
+   "wrist_wrap": 0.0204305814812904
+  },
+  {
+   "method": "qaoa",
+   "n": 24,
+   "exact": 23.659370673094912,
+   "p_opt": 0.004385420614373073,
+   "p_opt_uniform": 0.000244140625,
+   "best": 23.659370673094912,
+   "approx": 0.6286267981468484,
+   "travel": 6.750789156711405,
+   "flips": 0,
+   "wrist_wrap": 0.0204305814812904
+  },
+  {
+   "method": "qaoa",
+   "n": 24,
+   "exact": 23.659370673094912,
+   "p_opt": 0.004385420614373073,
+   "p_opt_uniform": 0.000244140625,
+   "best": 23.659370673094912,
+   "approx": 0.6286267981468484,
+   "travel": 6.750789156711405,
+   "flips": 0,
+   "wrist_wrap": 0.0204305814812904
+  },
+  {
+   "method": "qaoa",
+   "n": 24,
+   "exact": 29.189645725786892,
+   "p_opt": 0.005403220196245095,
+   "p_opt_uniform": 0.000244140625,
+   "best": 29.189645725786892,
+   "approx": 0.6220390838770719,
+   "travel": 6.429265799956712,
+   "flips": 0,
+   "wrist_wrap": 1.5937667142702168
+  },
+  {
+   "method": "qaoa",
+   "n": 24,
+   "exact": 27.031863283988955,
+   "p_opt": 0.002862211669282677,
+   "p_opt_uniform": 0.000244140625,
+   "best": 27.031863283988955,
+   "approx": 0.6503182994506873,
+   "travel": 7.232795777685704,
+   "flips": 0,
+   "wrist_wrap": 1.7380898717671147
+  },
+  {
+   "method": "qaoa",
+   "n": 24,
+   "exact": 23.659370673094912,
+   "p_opt": 0.004385420614373073,
+   "p_opt_uniform": 0.000244140625,
+   "best": 23.659370673094912,
+   "approx": 0.6286267981468484,
+   "travel": 6.750789156711405,
+   "flips": 0,
+   "wrist_wrap": 0.0204305814812904
+  },
+  {
+   "method": "qaoa",
+   "n": 24,
+   "exact": 27.031863283988955,
+   "p_opt": 0.0032994668914331344,
+   "p_opt_uniform": 0.000244140625,
+   "best": 27.521464742909664,
+   "approx": 0.6351904147896313,
+   "travel": 7.273217592666892,
+   "flips": 0,
+   "wrist_wrap": 3.233659790202852
+  }
+ ],
+ "events": [
+  [
+   0.0,
+   "dish 0 (bowl, 0.85 kg) from pose N -> slot 0"
+  ],
+  [
+   86.38,
+   "placed dish 0 (bowl) err 0.5 cm tilt 0.0 deg peak force 0.0 N OK"
+  ],
+  [
+   94.0,
+   "dish 3 (plate, 0.73 kg) from pose S -> slot 2"
+  ],
+  [
+   104.04,
+   "base planning failed; agents near start/goal: none"
+  ],
+  [
+   104.04,
+   "navigation to the table failed"
+  ],
+  [
+   104.04,
+   "dish 3: blocked where the robot stands, waiting 10 s"
+  ],
+  [
+   114.04,
+   "dish 3 (plate, 0.73 kg) from pose S -> slot 2"
+  ],
+  [
+   124.08,
+   "base planning failed; agents near start/goal: none"
+  ],
+  [
+   124.08,
+   "navigation to the table failed"
+  ],
+  [
+   124.08,
+   "dish 3: blocked where the robot stands, waiting 10 s"
+  ],
+  [
+   134.08,
+   "dish 3 (plate, 0.73 kg) from pose S -> slot 2"
+  ],
+  [
+   144.08,
+   "base planning failed; agents near start/goal: none"
+  ],
+  [
+   144.08,
+   "navigation to the table failed"
+  ],
+  [
+   144.08,
+   "dish 3: blocked where the robot stands, waiting 10 s"
+  ],
+  [
+   154.08,
+   "dish 3 (plate, 0.73 kg) from pose S -> slot 2"
+  ],
+  [
+   164.08,
+   "base planning failed; agents near start/goal: none"
+  ],
+  [
+   164.08,
+   "navigation to the table failed"
+  ],
+  [
+   164.08,
+   "dish 3: blocked where the robot stands, waiting 10 s"
+  ],
+  [
+   174.08,
+   "dish 3 (plate, 0.73 kg) from pose S -> slot 2"
+  ],
+  [
+   184.08,
+   "base planning failed; agents near start/goal: person_A(adult) 1.07 m"
+  ],
+  [
+   184.08,
+   "navigation to the table failed"
+  ],
+  [
+   184.08,
+   "dish 3: blocked where the robot stands, waiting 10 s"
+  ],
+  [
+   194.08,
+   "dish 3 (plate, 0.73 kg) from pose S -> slot 2"
+  ],
+  [
+   204.08,
+   "base planning failed; agents near start/goal: none"
+  ],
+  [
+   204.08,
+   "navigation to the table failed"
+  ],
+  [
+   204.08,
+   "dish 3: blocked where the robot stands, waiting 10 s"
+  ],
+  [
+   214.08,
+   "dish 3 (plate, 0.73 kg) from pose S -> slot 2"
+  ],
+  [
+   224.08,
+   "base planning failed; agents near start/goal: none"
+  ],
+  [
+   224.08,
+   "navigation to the table failed"
+  ],
+  [
+   224.08,
+   "dish 3: blocked where the robot stands, waiting 10 s"
+  ],
+  [
+   234.08,
+   "dish 3 (plate, 0.73 kg) from pose S -> slot 2"
+  ],
+  [
+   244.08,
+   "base planning failed; agents near start/goal: none"
+  ],
+  [
+   244.08,
+   "navigation to the table failed"
+  ],
+  [
+   244.08,
+   "dish 3: will retry later"
+  ],
+  [
+   244.08,
+   "dish 2 (deepbowl, 1.01 kg) from pose E -> slot 4"
+  ],
+  [
+   250.32,
+   "CONTACT with cat (cat), base speed 0.00 m/s, TCP speed 0.00 m/s"
+  ],
+  [
+   291.06,
+   "spill: tilt 10.0 deg, slosh 0.0 deg (phase align)"
+  ],
+  [
+   296.64,
+   "placed dish 2 (deepbowl) err 1.8 cm tilt 0.0 deg peak force 202.8 N OK"
+  ],
+  [
+   306.72,
+   "dish 1 (cup, 0.41 kg) from pose S -> slot 5"
+  ],
+  [
+   316.72,
+   "base planning failed; agents near start/goal: none"
+  ],
+  [
+   316.72,
+   "navigation to the table failed"
+  ],
+  [
+   316.72,
+   "dish 1: will retry later"
+  ],
+  [
+   316.72,
+   "dish 3 (plate, 0.73 kg) from pose S -> slot 2"
+  ],
+  [
+   326.72,
+   "base planning failed; agents near start/goal: none"
+  ],
+  [
+   326.72,
+   "navigation to the table failed"
+  ],
+  [
+   326.72,
+   "dish 1 (cup, 0.41 kg) from pose S -> slot 5"
+  ],
+  [
+   336.72,
+   "base planning failed; agents near start/goal: vacuum(vacuum) 0.67 m"
+  ],
+  [
+   336.72,
+   "navigation to the table failed"
+  ]
+ ],
+ "wall_total": 423.94438004493713
+}

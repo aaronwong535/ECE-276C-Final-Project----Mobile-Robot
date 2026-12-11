@@ -1,0 +1,157 @@
+{
+ "config": "Q2",
+ "seed": 0,
+ "layout": 0,
+ "step_hz": 50.0,
+ "n_dishes": 4,
+ "dishes_done": 4,
+ "success": true,
+ "cycle_time": 376.5000000010696,
+ "wall_time": 653.7664313316345,
+ "collisions_agent": 1,
+ "collisions_robot_moving": 0,
+ "collisions_static": 0,
+ "min_sep": {
+  "adult": 0.2427592341188355,
+  "adult_seated": 0.8856727962754555,
+  "dog": 0.279326457676379,
+  "cat": -0.3346856007004657,
+  "vacuum": 0.16976799061391004
+ },
+ "intrusion_time": {
+  "vacuum": 6.1899999999999125,
+  "adult": 14.649999999999732,
+  "dog": 22.25000000000068,
+  "cat": 8.719999999999859
+ },
+ "stops": 121,
+ "stop_time": 9.099999999999895,
+ "wait_time": 5.0,
+ "replans": 7,
+ "plan_calls": 51,
+ "plan_time": 49.81017327308655,
+ "fallbacks": 0,
+ "plan_fail": 26,
+ "tilt_max": 8.44849272135696,
+ "slosh_max": 8.380487323242475,
+ "spills": 0,
+ "place_err_mean": 0.008003754650343737,
+ "place_err_max": 0.01534765629701465,
+ "place_force_max": 79.9995143192211,
+ "tcp_err_acc_rms": 0.002172912142783865,
+ "tcp_err_acc_max": 0.006420589588821524,
+ "tcp_err_rms": 0.004921880100320333,
+ "base_travel": 52.89924566635871,
+ "arm_travel": 58.87323913093191,
+ "wrist_flips": 1,
+ "gp_evals": 18776,
+ "grasp_fail": 0,
+ "taskplan": {
+  "poses": [
+   "W",
+   "E",
+   "E",
+   "N"
+  ],
+  "slots": [
+   1,
+   0,
+   2,
+   4
+  ],
+  "order": [
+   1,
+   0,
+   2,
+   3
+  ],
+  "table_cost": 116.97253983271762,
+  "rack_cost": 34.347866234351066,
+  "stats": {
+   "blocking_pairs": 0,
+   "poses_used": 3
+  },
+  "compute_s": 1.905730962753296
+ },
+ "ik_stats": [
+  {
+   "method": "nearest",
+   "travel": 6.816453297988764,
+   "flips": 0,
+   "wrist_wrap": 0.09395938670028414
+  },
+  {
+   "method": "nearest",
+   "travel": 6.663731985946416,
+   "flips": 0,
+   "wrist_wrap": 0.09031125485387537
+  },
+  {
+   "method": "nearest",
+   "travel": 5.886585080844054,
+   "flips": 0,
+   "wrist_wrap": 0.044979215759902935
+  },
+  {
+   "method": "nearest",
+   "travel": 6.210157870665105,
+   "flips": 1,
+   "wrist_wrap": 0.12992257820825515
+  }
+ ],
+ "events": [
+  [
+   0.0,
+   "dish 1 (cup, 0.36 kg) from pose E -> slot 0"
+  ],
+  [
+   92.94,
+   "placed dish 1 (cup) err 0.2 cm tilt 0.0 deg peak force 0.0 N OK"
+  ],
+  [
+   111.36,
+   "dish 0 (bowl, 0.69 kg) from pose W -> slot 1"
+  ],
+  [
+   149.92,
+   "arm planning failed (free): start valid True, goal valid True, clearance [0.118, 0.008], static [0.118, 0.008], self [0.184, 0.179], tilt [0.0, 0.0]"
+  ],
+  [
+   149.92,
+   "retrying G0 with another IK solution"
+  ],
+  [
+   221.66,
+   "placed dish 0 (bowl) err 0.8 cm tilt 0.0 deg peak force 0.0 N OK"
+  ],
+  [
+   229.22,
+   "dish 2 (deepbowl, 1.28 kg) from pose E -> slot 2"
+  ],
+  [
+   242.58,
+   "CONTACT with cat (cat), base speed 0.00 m/s, TCP speed 0.00 m/s"
+  ],
+  [
+   281.56,
+   "placed dish 2 (deepbowl) err 0.7 cm tilt 0.0 deg peak force 0.0 N OK"
+  ],
+  [
+   292.4,
+   "dish 3 (plate, 0.75 kg) from pose N -> slot 4"
+  ],
+  [
+   349.26,
+   "arm planning failed (carry): start valid True, goal valid True, clearance [0.071, 0.063], static [0.288, 0.063], self [0.071, 0.185], tilt [0.0, 0.0]"
+  ],
+  [
+   349.26,
+   "retrying L0 with another IK solution"
+  ],
+  [
+   366.24,
+   "placed dish 3 (plate) err 1.5 cm tilt 0.0 deg peak force 80.0 N OK"
+  ]
+ ],
+ "wall_total": 655.5564584732056
+}

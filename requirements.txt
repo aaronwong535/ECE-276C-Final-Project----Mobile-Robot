@@ -1,0 +1,13 @@
+# versions used for the results in this repository
+numpy>=2.0
+scipy>=1.12
+torch>=2.2
+pybullet>=3.2.6
+qiskit>=2.0
+qiskit-aer>=0.15
+qiskit-ibm-runtime>=0.30
+matplotlib>=3.8
+imageio>=2.34
+imageio-ffmpeg>=0.5
+pillow>=10.0
+pytest>=8.0

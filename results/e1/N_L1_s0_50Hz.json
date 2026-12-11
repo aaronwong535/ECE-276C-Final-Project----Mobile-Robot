@@ -1,0 +1,592 @@
+{
+ "config": "N",
+ "seed": 0,
+ "layout": 1,
+ "step_hz": 50.0,
+ "n_dishes": 4,
+ "dishes_done": 0,
+ "success": false,
+ "cycle_time": 600.0019999996356,
+ "wall_time": 1444.1134839057922,
+ "collisions_agent": 2,
+ "collisions_robot_moving": 0,
+ "collisions_static": 47,
+ "min_sep": {
+  "adult": 0.22570750239766046,
+  "adult_seated": 0.2716280401688534,
+  "dog": 0.2844077115933936,
+  "cat": -0.24595486339917638,
+  "vacuum": 0.07744693989337312
+ },
+ "intrusion_time": {
+  "adult_seated": 4.259999999999954,
+  "dog": 136.9900000000204,
+  "adult": 57.769999999997076,
+  "cat": 27.980000000001574,
+  "vacuum": 15.159999999999721
+ },
+ "stops": 383,
+ "stop_time": 23.43999999999959,
+ "wait_time": 214.5,
+ "replans": 34,
+ "plan_calls": 344,
+ "plan_time": 853.575353384018,
+ "fallbacks": 199,
+ "plan_fail": 337,
+ "tilt_max": 0.26126860600125856,
+ "slosh_max": 0.0,
+ "spills": 0,
+ "place_err_mean": null,
+ "place_err_max": null,
+ "place_force_max": null,
+ "tcp_err_acc_rms": 0.00041421470126847324,
+ "tcp_err_acc_max": 0.002094875261730374,
+ "tcp_err_rms": 0.001096619013781785,
+ "base_travel": 30.11288864934783,
+ "arm_travel": 7.064997970077457,
+ "wrist_flips": 1,
+ "gp_evals": 0,
+ "grasp_fail": 0,
+ "taskplan": {
+  "poses": [
+   "N",
+   "S",
+   "E",
+   "S"
+  ],
+  "slots": [
+   1,
+   0,
+   3,
+   2
+  ],
+  "order": [
+   1,
+   0,
+   3,
+   2
+  ],
+  "table_cost": 138.22196816787516,
+  "rack_cost": 35.35762528082576,
+  "stats": {
+   "blocking_pairs": 0,
+   "poses_used": 3
+  },
+  "compute_s": 1.8751938343048096
+ },
+ "ik_stats": [
+  {
+   "method": "nearest",
+   "travel": 7.009279776525519,
+   "flips": 0,
+   "wrist_wrap": 0.03804527579308892
+  },
+  {
+   "method": "nearest",
+   "travel": 6.784561153723288,
+   "flips": 0,
+   "wrist_wrap": 0.0204305814812904
+  },
+  {
+   "method": "nearest",
+   "travel": 6.784561153723288,
+   "flips": 0,
+   "wrist_wrap": 0.0204305814812904
+  },
+  {
+   "method": "nearest",
+   "travel": 6.784561153723288,
+   "flips": 0,
+   "wrist_wrap": 0.0204305814812904
+  },
+  {
+   "method": "nearest",
+   "travel": 6.784561153723288,
+   "flips": 0,
+   "wrist_wrap": 0.0204305814812904
+  },
+  {
+   "method": "nearest",
+   "travel": 6.784561153723288,
+   "flips": 0,
+   "wrist_wrap": 0.0204305814812904
+  },
+  {
+   "method": "nearest",
+   "travel": 6.784561153723288,
+   "flips": 0,
+   "wrist_wrap": 0.0204305814812904
+  },
+  {
+   "method": "nearest",
+   "travel": 6.784561153723288,
+   "flips": 0,
+   "wrist_wrap": 0.0204305814812904
+  },
+  {
+   "method": "nearest",
+   "travel": 6.784561153723288,
+   "flips": 0,
+   "wrist_wrap": 0.0204305814812904
+  },
+  {
+   "method": "nearest",
+   "travel": 6.424297603820355,
+   "flips": 0,
+   "wrist_wrap": 1.6203791646530963
+  },
+  {
+   "method": "nearest",
+   "travel": 6.8222750871486895,
+   "flips": 0,
+   "wrist_wrap": 0.17197191481730556
+  },
+  {
+   "method": "nearest",
+   "travel": 6.784561153723288,
+   "flips": 0,
+   "wrist_wrap": 0.0204305814812904
+  },
+  {
+   "method": "nearest",
+   "travel": 6.7626586249209995,
+   "flips": 1,
+   "wrist_wrap": 0.7478471776557736
+  }
+ ],
+ "events": [
+  [
+   0.0,
+   "dish 1: every reachable pose occupied by people, deferred"
+  ],
+  [
+   0.0,
+   "dish 0 (bowl, 0.85 kg) from pose N -> slot 1"
+  ],
+  [
+   53.89,
+   "base touches furniture at [2.77, 4.49, -1.64] during nav_carry (cmd [0.12, 0.25, -0.06])"
+  ],
+  [
+   55.71,
+   "base touches furniture at [2.81, 4.67, -1.68] during nav_carry (cmd [0.04, -0.0, 0.01])"
+  ],
+  [
+   97.87,
+   "base touches furniture at [2.8, 4.61, -1.68] during nav_carry (cmd [0.06, 0.02, -0.05])"
+  ],
+  [
+   97.95,
+   "base touches furniture at [2.81, 4.61, -1.68] during nav_carry (cmd [0.07, 0.03, -0.08])"
+  ],
+  [
+   97.97,
+   "base touches furniture at [2.81, 4.61, -1.69] during nav_carry (cmd [0.07, 0.03, -0.09])"
+  ],
+  [
+   99.89,
+   "base touches furniture at [2.8, 4.59, -1.67] during nav_carry (cmd [0.05, 0.02, -0.03])"
+  ],
+  [
+   99.91,
+   "base touches furniture at [2.8, 4.59, -1.67] during nav_carry (cmd [0.05, 0.02, -0.05])"
+  ],
+  [
+   108.02,
+   "CONTACT with cat (cat), base speed 0.00 m/s, TCP speed 0.00 m/s"
+  ],
+  [
+   115.38,
+   "base touches furniture at [2.81, 4.67, -1.67] during nav_carry (cmd [0.03, 0.0, 0.02])"
+  ],
+  [
+   115.41,
+   "base touches furniture at [2.81, 4.67, -1.67] during nav_carry (cmd [0.04, -0.0, 0.0])"
+  ],
+  [
+   120.89,
+   "base touches furniture at [2.8, 4.59, -1.67] during nav_carry (cmd [0.06, 0.02, -0.06])"
+  ],
+  [
+   120.95,
+   "base touches furniture at [2.8, 4.59, -1.67] during nav_carry (cmd [0.07, 0.03, -0.08])"
+  ],
+  [
+   121.57,
+   "base touches furniture at [2.81, 4.59, -1.69] during nav_carry (cmd [0.05, 0.02, -0.04])"
+  ],
+  [
+   121.73,
+   "base touches furniture at [2.81, 4.59, -1.7] during nav_carry (cmd [0.06, 0.02, -0.07])"
+  ],
+  [
+   122.78,
+   "base touches furniture at [2.81, 4.63, -1.68] during nav_carry (cmd [0.0, 0.0, 0.0])"
+  ],
+  [
+   125.19,
+   "base touches furniture at [2.81, 4.61, -1.69] during nav_carry (cmd [0.06, 0.02, -0.05])"
+  ],
+  [
+   125.21,
+   "base touches furniture at [2.81, 4.61, -1.69] during nav_carry (cmd [0.06, 0.02, -0.06])"
+  ],
+  [
+   126.19,
+   "base touches furniture at [2.81, 4.6, -1.69] during nav_carry (cmd [0.06, 0.02, -0.06])"
+  ],
+  [
+   126.31,
+   "base touches furniture at [2.81, 4.6, -1.7] during nav_carry (cmd [0.06, 0.02, -0.08])"
+  ],
+  [
+   126.81,
+   "base touches furniture at [2.81, 4.6, -1.7] during nav_carry (cmd [0.05, 0.01, -0.02])"
+  ],
+  [
+   126.83,
+   "base touches furniture at [2.81, 4.6, -1.7] during nav_carry (cmd [0.05, 0.02, -0.03])"
+  ],
+  [
+   134.11,
+   "base touches furniture at [2.8, 4.57, -1.69] during nav_carry (cmd [0.05, 0.02, -0.05])"
+  ],
+  [
+   134.15,
+   "base touches furniture at [2.8, 4.57, -1.69] during nav_carry (cmd [0.0, 0.0, 0.0])"
+  ],
+  [
+   140.01,
+   "base touches furniture at [2.8, 4.57, -1.69] during nav_carry (cmd [0.0, 0.0, 0.0])"
+  ],
+  [
+   141.71,
+   "base touches furniture at [2.8, 4.56, -1.69] during nav_carry (cmd [0.05, 0.02, -0.04])"
+  ],
+  [
+   142.69,
+   "base touches furniture at [2.8, 4.57, -1.7] during nav_carry (cmd [0.05, 0.02, -0.04])"
+  ],
+  [
+   142.71,
+   "base touches furniture at [2.8, 4.57, -1.7] during nav_carry (cmd [0.0, 0.0, 0.0])"
+  ],
+  [
+   143.59,
+   "base touches furniture at [2.8, 4.57, -1.7] during nav_carry (cmd [0.04, 0.01, -0.03])"
+  ],
+  [
+   143.61,
+   "base touches furniture at [2.8, 4.57, -1.7] during nav_carry (cmd [0.04, 0.02, -0.03])"
+  ],
+  [
+   145.12,
+   "base touches furniture at [2.82, 4.68, -1.68] during nav_carry (cmd [0.04, 0.01, 0.0])"
+  ],
+  [
+   147.39,
+   "base touches furniture at [2.8, 4.6, -1.67] during nav_carry (cmd [0.06, 0.02, -0.05])"
+  ],
+  [
+   149.36,
+   "base touches furniture at [2.81, 4.68, -1.67] during nav_carry (cmd [0.04, 0.0, 0.02])"
+  ],
+  [
+   149.39,
+   "base touches furniture at [2.81, 4.68, -1.67] during nav_carry (cmd [0.04, -0.0, 0.0])"
+  ],
+  [
+   158.68,
+   "base touches furniture at [2.8, 4.6, -1.68] during nav_carry (cmd [0.05, 0.01, -0.02])"
+  ],
+  [
+   160.11,
+   "base touches furniture at [2.8, 4.61, -1.68] during nav_carry (cmd [0.06, 0.02, -0.06])"
+  ],
+  [
+   161.07,
+   "base touches furniture at [2.81, 4.61, -1.68] during nav_carry (cmd [0.06, 0.02, -0.04])"
+  ],
+  [
+   162.99,
+   "base touches furniture at [2.8, 4.6, -1.69] during nav_carry (cmd [0.07, 0.03, -0.08])"
+  ],
+  [
+   163.79,
+   "base touches furniture at [2.81, 4.59, -1.69] during nav_carry (cmd [0.05, 0.01, -0.03])"
+  ],
+  [
+   166.2,
+   "base touches furniture at [2.8, 4.6, -1.68] during nav_carry (cmd [0.05, 0.01, -0.03])"
+  ],
+  [
+   168.65,
+   "base touches furniture at [2.82, 4.64, -1.72] during nav_carry (cmd [0.07, 0.02, -0.08])"
+  ],
+  [
+   168.97,
+   "base touches furniture at [2.82, 4.65, -1.72] during nav_carry (cmd [0.04, 0.03, 0.04])"
+  ],
+  [
+   169.99,
+   "base touches furniture at [2.82, 4.67, -1.69] during nav_carry (cmd [0.04, -0.0, 0.0])"
+  ],
+  [
+   171.33,
+   "base touches furniture at [2.82, 4.64, -1.72] during nav_carry (cmd [0.08, 0.03, -0.11])"
+  ],
+  [
+   171.35,
+   "base touches furniture at [2.82, 4.64, -1.72] during nav_carry (cmd [0.08, 0.03, -0.1])"
+  ],
+  [
+   171.69,
+   "base touches furniture at [2.83, 4.66, -1.73] during nav_carry (cmd [0.04, 0.04, 0.04])"
+  ],
+  [
+   171.81,
+   "base touches furniture at [2.83, 4.66, -1.72] during nav_carry (cmd [0.04, 0.02, 0.06])"
+  ],
+  [
+   172.14,
+   "base touches furniture at [2.82, 4.66, -1.7] during nav_carry (cmd [0.02, -0.0, 0.06])"
+  ],
+  [
+   172.62,
+   "nav ended FAILED goal (err 2.490 m)"
+  ],
+  [
+   172.62,
+   "navigation to the dishwasher blocked, retry 1"
+  ],
+  [
+   293.92,
+   "nav ended FAILED goal (err 2.479 m)"
+  ],
+  [
+   293.92,
+   "navigation to the dishwasher blocked, retry 2"
+  ],
+  [
+   303.92,
+   "base planning failed; agents near start/goal: person_B(adult) 1.08 m, dog(dog) 0.48 m"
+  ],
+  [
+   303.92,
+   "navigation to the dishwasher blocked, retry 3"
+  ],
+  [
+   303.92,
+   "navigation to the dishwasher failed"
+  ],
+  [
+   306.78,
+   "dish 3 (plate, 0.73 kg) from pose S -> slot 2"
+  ],
+  [
+   316.78,
+   "base planning failed; agents near start/goal: none"
+  ],
+  [
+   316.78,
+   "navigation to the table failed"
+  ],
+  [
+   316.78,
+   "dish 3: blocked where the robot stands, waiting 10 s"
+  ],
+  [
+   326.78,
+   "dish 3 (plate, 0.73 kg) from pose S -> slot 2"
+  ],
+  [
+   336.78,
+   "base planning failed; agents near start/goal: dog(dog) 0.96 m"
+  ],
+  [
+   336.78,
+   "navigation to the table failed"
+  ],
+  [
+   336.78,
+   "dish 3: blocked where the robot stands, waiting 10 s"
+  ],
+  [
+   346.78,
+   "dish 3 (plate, 0.73 kg) from pose S -> slot 2"
+  ],
+  [
+   356.78,
+   "base planning failed; agents near start/goal: person_C(adult) 0.96 m"
+  ],
+  [
+   356.78,
+   "navigation to the table failed"
+  ],
+  [
+   356.78,
+   "dish 3: blocked where the robot stands, waiting 10 s"
+  ],
+  [
+   366.78,
+   "dish 3 (plate, 0.73 kg) from pose S -> slot 2"
+  ],
+  [
+   369.28,
+   "CONTACT with cat (cat), base speed 0.00 m/s, TCP speed 0.00 m/s"
+  ],
+  [
+   376.78,
+   "base planning failed; agents near start/goal: none"
+  ],
+  [
+   376.78,
+   "navigation to the table failed"
+  ],
+  [
+   376.78,
+   "dish 3: blocked where the robot stands, waiting 10 s"
+  ],
+  [
+   386.78,
+   "dish 3 (plate, 0.73 kg) from pose S -> slot 2"
+  ],
+  [
+   396.78,
+   "base planning failed; agents near start/goal: none"
+  ],
+  [
+   396.78,
+   "navigation to the table failed"
+  ],
+  [
+   396.78,
+   "dish 3: blocked where the robot stands, waiting 10 s"
+  ],
+  [
+   406.78,
+   "dish 3 (plate, 0.73 kg) from pose S -> slot 2"
+  ],
+  [
+   416.78,
+   "base planning failed; agents near start/goal: none"
+  ],
+  [
+   416.78,
+   "navigation to the table failed"
+  ],
+  [
+   416.78,
+   "dish 3: blocked where the robot stands, waiting 10 s"
+  ],
+  [
+   426.78,
+   "dish 3 (plate, 0.73 kg) from pose S -> slot 2"
+  ],
+  [
+   436.78,
+   "base planning failed; agents near start/goal: none"
+  ],
+  [
+   436.78,
+   "navigation to the table failed"
+  ],
+  [
+   436.78,
+   "dish 3: blocked where the robot stands, waiting 10 s"
+  ],
+  [
+   446.78,
+   "dish 3 (plate, 0.73 kg) from pose S -> slot 2"
+  ],
+  [
+   456.78,
+   "base planning failed; agents near start/goal: none"
+  ],
+  [
+   456.78,
+   "navigation to the table failed"
+  ],
+  [
+   456.78,
+   "dish 3: will retry later"
+  ],
+  [
+   456.78,
+   "dish 2 (deepbowl, 1.01 kg) from pose E -> slot 3"
+  ],
+  [
+   466.78,
+   "base planning failed; agents near start/goal: person_A(adult) 1.15 m, person_C(adult) 0.85 m"
+  ],
+  [
+   466.78,
+   "pose E occupied by a person -> using S"
+  ],
+  [
+   476.78,
+   "base planning failed; agents near start/goal: cat(cat) 0.72 m, vacuum(vacuum) 0.77 m"
+  ],
+  [
+   476.78,
+   "navigation to the table failed"
+  ],
+  [
+   476.78,
+   "dish 2: will retry later"
+  ],
+  [
+   476.78,
+   "dish 1 (cup, 0.41 kg) from pose S -> slot 0"
+  ],
+  [
+   486.78,
+   "base planning failed; agents near start/goal: dog(dog) 0.94 m"
+  ],
+  [
+   486.78,
+   "navigation to the table failed"
+  ],
+  [
+   486.78,
+   "dish 1: will retry later"
+  ],
+  [
+   486.78,
+   "dish 3 (plate, 0.73 kg) from pose S -> slot 2"
+  ],
+  [
+   496.78,
+   "base planning failed; agents near start/goal: dog(dog) 0.95 m"
+  ],
+  [
+   496.78,
+   "navigation to the table failed"
+  ],
+  [
+   496.78,
+   "pose E occupied by a person -> using S"
+  ],
+  [
+   496.78,
+   "dish 2 (deepbowl, 1.01 kg) from pose S -> slot 3"
+  ],
+  [
+   506.78,
+   "base planning failed; agents near start/goal: none"
+  ],
+  [
+   511.18,
+   "base touches furniture at [2.83, 4.68, -1.81] during nav (cmd [0.07, -0.0, -0.12])"
+  ],
+  [
+   600.0,
+   "nav ended FAILED goal (err 1.596 m)"
+  ],
+  [
+   600.0,
+   "navigation to the table failed"
+  ]
+ ],
+ "wall_total": 1445.8153524398804
+}

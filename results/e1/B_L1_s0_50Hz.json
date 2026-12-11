@@ -1,0 +1,206 @@
+{
+ "config": "B",
+ "seed": 0,
+ "layout": 1,
+ "step_hz": 50.0,
+ "n_dishes": 4,
+ "dishes_done": 2,
+ "success": false,
+ "cycle_time": 600.0019999996356,
+ "wall_time": 682.8782815933228,
+ "collisions_agent": 2,
+ "collisions_robot_moving": 0,
+ "collisions_static": 0,
+ "min_sep": {
+  "adult": 0.13230986245385568,
+  "adult_seated": 0.2795564129793799,
+  "dog": 0.20580100082750521,
+  "cat": -0.3392164769727066,
+  "vacuum": -0.001182215513564594
+ },
+ "intrusion_time": {
+  "dog": 174.77999999998602,
+  "adult": 227.87999999993772,
+  "adult_seated": 12.299999999999782,
+  "vacuum": 96.26000000001234,
+  "cat": 37.49000000000111
+ },
+ "stops": 1501,
+ "stop_time": 202.26000000002966,
+ "wait_time": 60.0,
+ "replans": 146,
+ "plan_calls": 289,
+ "plan_time": 80.64917325973511,
+ "fallbacks": 0,
+ "plan_fail": 257,
+ "tilt_max": 7.301861724074699,
+ "slosh_max": 0.0,
+ "spills": 0,
+ "place_err_mean": 0.017442576386684,
+ "place_err_max": 0.030694965245089363,
+ "place_force_max": 96.4679833515603,
+ "tcp_err_acc_rms": 0.0014034313149766827,
+ "tcp_err_acc_max": 0.002804314804593736,
+ "tcp_err_rms": 0.0028943101132948936,
+ "base_travel": 46.47977500451341,
+ "arm_travel": 34.273481931420385,
+ "wrist_flips": 0,
+ "gp_evals": 0,
+ "grasp_fail": 0,
+ "taskplan": {
+  "poses": [
+   "N",
+   "S",
+   "E",
+   "S"
+  ],
+  "slots": [
+   1,
+   0,
+   3,
+   2
+  ],
+  "order": [
+   1,
+   0,
+   3,
+   2
+  ],
+  "table_cost": 138.22196816787516,
+  "rack_cost": 35.35762528082576,
+  "stats": {
+   "blocking_pairs": 0,
+   "poses_used": 3
+  },
+  "compute_s": 1.7916357517242432
+ },
+ "ik_stats": [
+  {
+   "method": "nearest",
+   "travel": 7.009279776525519,
+   "flips": 0,
+   "wrist_wrap": 0.03804527579308892
+  },
+  {
+   "method": "nearest",
+   "travel": 6.784561153723288,
+   "flips": 0,
+   "wrist_wrap": 0.0204305814812904
+  },
+  {
+   "method": "nearest",
+   "travel": 6.424297603820355,
+   "flips": 0,
+   "wrist_wrap": 1.6203791646530963
+  },
+  {
+   "method": "nearest",
+   "travel": 6.8222750871486895,
+   "flips": 0,
+   "wrist_wrap": 0.17197191481730556
+  }
+ ],
+ "events": [
+  [
+   0.0,
+   "dish 1: every reachable pose occupied by people, deferred"
+  ],
+  [
+   0.0,
+   "dish 0 (bowl, 0.85 kg) from pose N -> slot 1"
+  ],
+  [
+   111.68,
+   "placed dish 0 (bowl) err 0.4 cm tilt 0.0 deg peak force 0.0 N OK"
+  ],
+  [
+   120.12,
+   "dish 3 (plate, 0.73 kg) from pose S -> slot 2"
+  ],
+  [
+   242.43,
+   "nav ended FAILED goal (err 0.719 m)"
+  ],
+  [
+   242.43,
+   "navigation to the table failed"
+  ],
+  [
+   242.43,
+   "dish 3: will retry later"
+  ],
+  [
+   242.43,
+   "dish 2 (deepbowl, 1.01 kg) from pose E -> slot 3"
+  ],
+  [
+   323.06,
+   "base planning failed; agents near start/goal: person_A(adult) 1.13 m, dog(dog) 0.77 m"
+  ],
+  [
+   323.06,
+   "navigation to the dishwasher blocked, retry 1"
+  ],
+  [
+   333.06,
+   "base planning failed; agents near start/goal: dog(dog) 0.72 m"
+  ],
+  [
+   333.06,
+   "navigation to the dishwasher blocked, retry 2"
+  ],
+  [
+   338.76,
+   "CONTACT with cat (cat), base speed 0.00 m/s, TCP speed 0.00 m/s"
+  ],
+  [
+   424.76,
+   "placed dish 2 (deepbowl) err 3.1 cm tilt 0.0 deg peak force 96.5 N OK"
+  ],
+  [
+   434.54,
+   "dish 1 (cup, 0.41 kg) from pose S -> slot 0"
+  ],
+  [
+   449.26,
+   "CONTACT with vacuum (vacuum), base speed 0.00 m/s, TCP speed 0.00 m/s"
+  ],
+  [
+   600.0,
+   "nav ended FAILED goal (err 1.886 m)"
+  ],
+  [
+   600.0,
+   "navigation to the dishwasher blocked, retry 1"
+  ],
+  [
+   600.0,
+   "base planning failed; agents near start/goal: person_C(adult) 0.80 m, dog(dog) 1.17 m"
+  ],
+  [
+   600.0,
+   "navigation to the dishwasher blocked, retry 2"
+  ],
+  [
+   600.0,
+   "base planning failed; agents near start/goal: person_C(adult) 0.80 m, dog(dog) 1.17 m"
+  ],
+  [
+   600.0,
+   "navigation to the dishwasher blocked, retry 3"
+  ],
+  [
+   600.0,
+   "navigation to the dishwasher failed"
+  ],
+  [
+   600.0,
+   "arm path (free) timed out: tau -0.6/1.9, |q - q_d| 0.000"
+  ],
+  [
+   600.0,
+   "arm recovery to tuck failed"
+  ]
+ ],
+ "wall_total": 684.7076408863068
+}

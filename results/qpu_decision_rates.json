@@ -1,0 +1,148 @@
+{
+ "created": "2026-12-07T22:33:49",
+ "qpus": {
+  "rack": "ibm_kingston",
+  "table": "ibm_kingston",
+  "ik": "ibm_kingston",
+  "kernel": "ibm_fez"
+ },
+ "per_workload": {
+  "table": {
+   "decision": "task plan, table side",
+   "qpu": "ibm_kingston",
+   "circuits": 1,
+   "shots": 1024,
+   "seconds_per_call": 1.0549149957413235,
+   "overhead_s": 0.7732919999999979,
+   "seconds_per_shot": 0.00027502245677863833,
+   "max_rate_hz": 0.947943677013774,
+   "queue_s": 1.547784,
+   "wall_s_per_call": null,
+   "max_rate_hz_wall_clock": null,
+   "fits_step": {
+    "100 Hz": false,
+    "50 Hz": false,
+    "25 Hz": false
+   },
+   "needed": "once per table layout",
+   "runs_at_hz": 0.0016666666666666668,
+   "verdict": "on the QPU once per table layout: 1.1 s of the 600 s available",
+   "source": "measured in the main job"
+  },
+  "rack": {
+   "decision": "task plan, rack side",
+   "qpu": "ibm_kingston",
+   "circuits": 1,
+   "shots": 1024,
+   "seconds_per_call": 1.0606920848807597,
+   "overhead_s": 0.7732919999999979,
+   "seconds_per_shot": 0.00028066414539136894,
+   "max_rate_hz": 0.9427806752347148,
+   "queue_s": 1.547784,
+   "wall_s_per_call": null,
+   "max_rate_hz_wall_clock": null,
+   "fits_step": {
+    "100 Hz": false,
+    "50 Hz": false,
+    "25 Hz": false
+   },
+   "needed": "once per table layout",
+   "runs_at_hz": 0.0016666666666666668,
+   "verdict": "on the QPU once per table layout: 1.1 s of the 600 s available",
+   "source": "measured in the main job"
+  },
+  "ik": {
+   "decision": "IK selection before each pick",
+   "qpu": "ibm_kingston",
+   "circuits": 1,
+   "shots": 512,
+   "seconds_per_call": 2.0,
+   "overhead_s": 0.7732919999999979,
+   "seconds_per_shot": 0.000276301840709797,
+   "max_rate_hz": 0.5,
+   "queue_s": 1.547784,
+   "wall_s_per_call": 13.004412253697714,
+   "max_rate_hz_wall_clock": 0.07689697777119124,
+   "fits_step": {
+    "100 Hz": false,
+    "50 Hz": false,
+    "25 Hz": false
+   },
+   "needed": "once per dish trip (~60 s)",
+   "runs_at_hz": 0.016666666666666666,
+   "verdict": "on the QPU once per dish trip (~60 s): 2.0 s of the 60 s available",
+   "source": "measured: 3 single-decision jobs"
+  },
+  "kernel": {
+   "decision": "residual-GP feed-forward, Nystrom kernel (6 joints x 16 circuits)",
+   "qpu": "ibm_fez",
+   "circuits": 96,
+   "shots": 200,
+   "seconds_per_call": 5.407161006434937,
+   "overhead_s": 0.0,
+   "seconds_per_shot": 0.000281622969085153,
+   "max_rate_hz": 0.18493993406335102,
+   "queue_s": 1.260096,
+   "wall_s_per_call": null,
+   "max_rate_hz_wall_clock": null,
+   "fits_step": {
+    "100 Hz": false,
+    "50 Hz": false,
+    "25 Hz": false
+   },
+   "needed": "every decision step",
+   "runs_at_hz": null,
+   "verdict": "stays classical in the decision step (the QPU could refresh it every 5.4 s at most)",
+   "source": "measured in the main job"
+  }
+ },
+ "summary": {
+  "fastest_quantum_call_hz": 0.947943677013774,
+  "fastest_call_s": 1.0549149957413235,
+  "decision_step_hz": 50.0,
+  "qpu_inside_decision_step": false,
+  "reason": "the fastest QPU call takes 1.05 s (0.95 Hz), 26x a 25 Hz step (40 ms): the decision step stays classical at 50 Hz and the QPU answers asynchronously (task plan, IK selection) at most at 0.95 Hz",
+  "source": "measured",
+  "closed_loop": {
+   "calls": 3,
+   "wall_s": 39.01323676109314,
+   "decisions_per_minute": 4.613818666271475,
+   "note": "IK decision submitted again as soon as the previous answer arrived (submit -> answer, queue included): what the robot would get"
+  }
+ },
+ "probes": [
+  {
+   "call": 1,
+   "job_id": "dcbqbs4aia7s73ete1g0",
+   "wall_s": 7.426327466964722,
+   "qpu_seconds": 2,
+   "queue_s": 1.478488,
+   "cap_qpu_s": 15,
+   "chain_optimal": true,
+   "chain_gap": 0.0,
+   "baseline_gap": 0.0
+  },
+  {
+   "call": 2,
+   "job_id": "dcbqbtso36ts73d66b3g",
+   "wall_s": 22.209943056106567,
+   "qpu_seconds": 2,
+   "queue_s": 1.202705,
+   "cap_qpu_s": 15,
+   "chain_optimal": true,
+   "chain_gap": 0.0,
+   "baseline_gap": 0.0
+  },
+  {
+   "call": 3,
+   "job_id": "dcbqc3kaia7s73ete1rg",
+   "wall_s": 9.37696623802185,
+   "qpu_seconds": 2.0,
+   "queue_s": 1.868074,
+   "cap_qpu_s": 15,
+   "chain_optimal": true,
+   "chain_gap": 0.0,
+   "baseline_gap": 0.0
+  }
+ ]
+}

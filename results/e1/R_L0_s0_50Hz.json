@@ -1,0 +1,221 @@
+{
+ "config": "R",
+ "seed": 0,
+ "layout": 0,
+ "step_hz": 50.0,
+ "n_dishes": 4,
+ "dishes_done": 4,
+ "success": true,
+ "cycle_time": 518.20000000157,
+ "wall_time": 692.7611083984375,
+ "collisions_agent": 0,
+ "collisions_robot_moving": 0,
+ "collisions_static": 0,
+ "min_sep": {
+  "adult": 0.06669631430760653,
+  "adult_seated": 3.845308375254773,
+  "dog": 0.2637982081872281,
+  "cat": 0.07978502828294262,
+  "vacuum": 0.021600062910333367
+ },
+ "intrusion_time": {
+  "vacuum": 43.899999999999835,
+  "adult": 165.03999999999488,
+  "cat": 5.509999999999927,
+  "dog": 31.650000000002148
+ },
+ "stops": 550,
+ "stop_time": 125.13999999999224,
+ "wait_time": 11.0,
+ "replans": 139,
+ "plan_calls": 198,
+ "plan_time": 147.54982256889343,
+ "fallbacks": 67,
+ "plan_fail": 159,
+ "tilt_max": 14.891951555683471,
+ "slosh_max": 9.899763846401113,
+ "spills": 2,
+ "place_err_mean": 0.009783279549889006,
+ "place_err_max": 0.027775794719536753,
+ "place_force_max": 203.0439115693594,
+ "tcp_err_acc_rms": 0.0019139154393407669,
+ "tcp_err_acc_max": 0.003642641727144892,
+ "tcp_err_rms": 0.016314666233339624,
+ "base_travel": 55.54848765549255,
+ "arm_travel": 62.92474915463587,
+ "wrist_flips": 4,
+ "gp_evals": 25878,
+ "grasp_fail": 0,
+ "taskplan": {
+  "poses": [
+   "W",
+   "E",
+   "E",
+   "N"
+  ],
+  "slots": [
+   0,
+   5,
+   4,
+   2
+  ],
+  "order": [
+   0,
+   3,
+   2,
+   1
+  ],
+  "table_cost": 116.97253983271762,
+  "rack_cost": 30.883279883078444,
+  "stats": {
+   "blocking_pairs": 0,
+   "poses_used": 3
+  },
+  "compute_s": 2.005206346511841
+ },
+ "ik_stats": [
+  {
+   "method": "exact",
+   "n": 24,
+   "exact": 43.328551546443585,
+   "travel": 7.582473113704206,
+   "flips": 1,
+   "wrist_wrap": 0.5134882171624178
+  },
+  {
+   "method": "exact",
+   "n": 24,
+   "exact": 22.142872656352463,
+   "travel": 5.81565491082266,
+   "flips": 0,
+   "wrist_wrap": 0.050833820139876806
+  },
+  {
+   "method": "exact",
+   "n": 22,
+   "exact": 28.99148958994318,
+   "travel": 6.408829364074483,
+   "flips": 0,
+   "wrist_wrap": 1.5897531208745521
+  },
+  {
+   "method": "exact",
+   "n": 17,
+   "exact": 47.91965585963037,
+   "travel": 6.824981296443552,
+   "flips": 1,
+   "wrist_wrap": 0.5131504564469225
+  },
+  {
+   "method": "exact",
+   "n": 23,
+   "exact": 64.92027508164348,
+   "travel": 8.22125649434589,
+   "flips": 2,
+   "wrist_wrap": 1.7090097201582588
+  },
+  {
+   "method": "exact",
+   "n": 24,
+   "exact": 25.47739426373746,
+   "travel": 6.483067453596229,
+   "flips": 0,
+   "wrist_wrap": 3.1275380450937553
+  }
+ ],
+ "events": [
+  [
+   0.0,
+   "dish 0 (bowl, 0.69 kg) from pose W -> slot 0"
+  ],
+  [
+   120.3,
+   "nav ended FAILED goal (err 3.509 m)"
+  ],
+  [
+   120.3,
+   "navigation to the table failed"
+  ],
+  [
+   120.3,
+   "dish 0: will retry later"
+  ],
+  [
+   120.3,
+   "dish 3 (plate, 0.75 kg) from pose N -> slot 2"
+  ],
+  [
+   180.36,
+   "placed dish 3 (plate) err 0.2 cm tilt 0.0 deg peak force 0.0 N OK"
+  ],
+  [
+   190.56,
+   "dish 2 (deepbowl, 1.28 kg) from pose E -> slot 4"
+  ],
+  [
+   249.14,
+   "spill: tilt 10.0 deg, slosh 0.0 deg (phase align)"
+  ],
+  [
+   254.6,
+   "placed dish 2 (deepbowl) err 2.8 cm tilt 0.0 deg peak force 203.0 N OK"
+  ],
+  [
+   263.12,
+   "pose E occupied by a person -> using N"
+  ],
+  [
+   263.12,
+   "dish 1 (cup, 0.36 kg) from pose N -> slot 5"
+  ],
+  [
+   291.56,
+   "arm planning failed (carry): start valid True, goal valid True, clearance [0.118, 0.117], static [0.118, 0.118], self [0.199, 0.117], tilt [0.0, 0.0]"
+  ],
+  [
+   291.56,
+   "carry path failed: lifting higher and replanning"
+  ],
+  [
+   301.06,
+   "arm planning failed (carry): start valid True, goal valid True, clearance [0.118, 0.117], static [0.118, 0.118], self [0.192, 0.117], tilt [0.0, 0.0]"
+  ],
+  [
+   301.06,
+   "carrying-arm path to carry pose failed: setting the dish back down"
+  ],
+  [
+   304.62,
+   "spill: tilt 10.0 deg, slosh 0.0 deg (phase putback)"
+  ],
+  [
+   311.24,
+   "dish 1: will retry later"
+  ],
+  [
+   317.5,
+   "pose W occupied by a person -> using S"
+  ],
+  [
+   317.5,
+   "dish 0 (bowl, 0.69 kg) from pose S -> slot 0"
+  ],
+  [
+   327.5,
+   "base planning failed; agents near start/goal: none"
+  ],
+  [
+   457.18,
+   "placed dish 0 (bowl) err 0.6 cm tilt 0.0 deg peak force 0.0 N OK"
+  ],
+  [
+   463.18,
+   "dish 1 (cup, 0.36 kg) from pose E -> slot 5"
+  ],
+  [
+   510.84,
+   "placed dish 1 (cup) err 0.3 cm tilt 0.0 deg peak force 0.0 N OK"
+  ]
+ ],
+ "wall_total": 694.5547752380371
+}

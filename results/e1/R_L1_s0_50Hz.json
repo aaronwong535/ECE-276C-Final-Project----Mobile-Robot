@@ -1,0 +1,386 @@
+{
+ "config": "R",
+ "seed": 0,
+ "layout": 1,
+ "step_hz": 50.0,
+ "n_dishes": 4,
+ "dishes_done": 2,
+ "success": false,
+ "cycle_time": 600.0019999996356,
+ "wall_time": 1133.1617803573608,
+ "collisions_agent": 1,
+ "collisions_robot_moving": 0,
+ "collisions_static": 0,
+ "min_sep": {
+  "adult": 0.17321660430934455,
+  "adult_seated": 0.3743879337405453,
+  "dog": 0.18881904119061638,
+  "cat": -0.1277402400276693,
+  "vacuum": 0.01093053732656124
+ },
+ "intrusion_time": {
+  "dog": 183.7099999999779,
+  "adult": 52.289999999998166,
+  "adult_seated": 7.22999999999989,
+  "cat": 37.58000000000109,
+  "vacuum": 34.64000000000168
+ },
+ "stops": 1230,
+ "stop_time": 104.61999999999632,
+ "wait_time": 175.5,
+ "replans": 74,
+ "plan_calls": 313,
+ "plan_time": 308.07910442352295,
+ "fallbacks": 142,
+ "plan_fail": 286,
+ "tilt_max": 12.258191060530718,
+ "slosh_max": 0.0,
+ "spills": 1,
+ "place_err_mean": 0.009867144638644422,
+ "place_err_max": 0.01657497630575901,
+ "place_force_max": 156.46817652362694,
+ "tcp_err_acc_rms": 0.0008297763363650772,
+ "tcp_err_acc_max": 0.002838802153643896,
+ "tcp_err_rms": 0.005358734349611155,
+ "base_travel": 42.34706772291466,
+ "arm_travel": 33.79720874681354,
+ "wrist_flips": 2,
+ "gp_evals": 30012,
+ "grasp_fail": 0,
+ "taskplan": {
+  "poses": [
+   "N",
+   "S",
+   "E",
+   "S"
+  ],
+  "slots": [
+   0,
+   5,
+   4,
+   2
+  ],
+  "order": [
+   0,
+   3,
+   2,
+   1
+  ],
+  "table_cost": 138.22196816787516,
+  "rack_cost": 30.883279883078444,
+  "stats": {
+   "blocking_pairs": 0,
+   "poses_used": 3
+  },
+  "compute_s": 1.991436243057251
+ },
+ "ik_stats": [
+  {
+   "method": "exact",
+   "n": 24,
+   "exact": 22.773458008405917,
+   "travel": 7.309109041687136,
+   "flips": 1,
+   "wrist_wrap": 0.48577841639584984
+  },
+  {
+   "method": "exact",
+   "n": 24,
+   "exact": 23.659370673094912,
+   "travel": 6.750789156711405,
+   "flips": 0,
+   "wrist_wrap": 0.0204305814812904
+  },
+  {
+   "method": "exact",
+   "n": 24,
+   "exact": 23.659370673094912,
+   "travel": 6.750789156711405,
+   "flips": 0,
+   "wrist_wrap": 0.0204305814812904
+  },
+  {
+   "method": "exact",
+   "n": 24,
+   "exact": 29.189645725786892,
+   "travel": 6.429265799956712,
+   "flips": 0,
+   "wrist_wrap": 1.5937667142702168
+  },
+  {
+   "method": "exact",
+   "n": 24,
+   "exact": 27.031863283988955,
+   "travel": 7.232795777685704,
+   "flips": 0,
+   "wrist_wrap": 1.7380898717671147
+  },
+  {
+   "method": "exact",
+   "n": 24,
+   "exact": 27.031863283988955,
+   "travel": 7.232795777685704,
+   "flips": 0,
+   "wrist_wrap": 1.7380898717671147
+  },
+  {
+   "method": "exact",
+   "n": 24,
+   "exact": 27.031863283988955,
+   "travel": 7.232795777685704,
+   "flips": 0,
+   "wrist_wrap": 1.7380898717671147
+  },
+  {
+   "method": "exact",
+   "n": 24,
+   "exact": 27.031863283988955,
+   "travel": 7.232795777685704,
+   "flips": 0,
+   "wrist_wrap": 1.7380898717671147
+  },
+  {
+   "method": "exact",
+   "n": 24,
+   "exact": 27.031863283988955,
+   "travel": 7.232795777685704,
+   "flips": 0,
+   "wrist_wrap": 1.7380898717671147
+  },
+  {
+   "method": "exact",
+   "n": 24,
+   "exact": 27.031863283988955,
+   "travel": 7.232795777685704,
+   "flips": 0,
+   "wrist_wrap": 1.7380898717671147
+  },
+  {
+   "method": "exact",
+   "n": 24,
+   "exact": 27.031863283988955,
+   "travel": 7.232795777685704,
+   "flips": 0,
+   "wrist_wrap": 1.7380898717671147
+  },
+  {
+   "method": "exact",
+   "n": 24,
+   "exact": 22.773458008405917,
+   "travel": 7.309109041687136,
+   "flips": 1,
+   "wrist_wrap": 0.48577841639584984
+  }
+ ],
+ "events": [
+  [
+   0.0,
+   "dish 0 (bowl, 0.85 kg) from pose N -> slot 0"
+  ],
+  [
+   120.3,
+   "nav ended FAILED goal (err 1.628 m)"
+  ],
+  [
+   120.3,
+   "navigation to the table failed"
+  ],
+  [
+   120.3,
+   "dish 0: will retry later"
+  ],
+  [
+   120.3,
+   "dish 3 (plate, 0.73 kg) from pose S -> slot 2"
+  ],
+  [
+   130.33,
+   "base planning failed; agents near start/goal: none"
+  ],
+  [
+   130.33,
+   "navigation to the table failed"
+  ],
+  [
+   130.33,
+   "dish 3: blocked where the robot stands, waiting 10 s"
+  ],
+  [
+   140.33,
+   "dish 3 (plate, 0.73 kg) from pose S -> slot 2"
+  ],
+  [
+   282.5,
+   "placed dish 3 (plate) err 0.3 cm tilt 0.0 deg peak force 0.0 N OK"
+  ],
+  [
+   288.24,
+   "dish 2 (deepbowl, 1.01 kg) from pose E -> slot 4"
+  ],
+  [
+   313.81,
+   "CONTACT with cat (cat), base speed 0.00 m/s, TCP speed 0.00 m/s"
+  ],
+  [
+   337.06,
+   "spill: tilt 10.0 deg, slosh 0.0 deg (phase align)"
+  ],
+  [
+   342.54,
+   "placed dish 2 (deepbowl) err 1.7 cm tilt 0.0 deg peak force 156.5 N OK"
+  ],
+  [
+   351.06,
+   "dish 1 (cup, 0.41 kg) from pose S -> slot 5"
+  ],
+  [
+   361.06,
+   "base planning failed; agents near start/goal: dog(dog) 1.12 m"
+  ],
+  [
+   361.06,
+   "navigation to the table failed"
+  ],
+  [
+   361.06,
+   "dish 1: blocked where the robot stands, waiting 10 s"
+  ],
+  [
+   371.06,
+   "dish 1 (cup, 0.41 kg) from pose S -> slot 5"
+  ],
+  [
+   381.06,
+   "base planning failed; agents near start/goal: none"
+  ],
+  [
+   381.06,
+   "navigation to the table failed"
+  ],
+  [
+   381.06,
+   "dish 1: blocked where the robot stands, waiting 10 s"
+  ],
+  [
+   391.06,
+   "dish 1 (cup, 0.41 kg) from pose S -> slot 5"
+  ],
+  [
+   401.06,
+   "base planning failed; agents near start/goal: none"
+  ],
+  [
+   401.06,
+   "navigation to the table failed"
+  ],
+  [
+   401.06,
+   "dish 1: blocked where the robot stands, waiting 10 s"
+  ],
+  [
+   411.06,
+   "dish 1 (cup, 0.41 kg) from pose S -> slot 5"
+  ],
+  [
+   421.06,
+   "base planning failed; agents near start/goal: none"
+  ],
+  [
+   421.06,
+   "navigation to the table failed"
+  ],
+  [
+   421.06,
+   "dish 1: blocked where the robot stands, waiting 10 s"
+  ],
+  [
+   431.06,
+   "dish 1 (cup, 0.41 kg) from pose S -> slot 5"
+  ],
+  [
+   441.06,
+   "base planning failed; agents near start/goal: cat(cat) 0.74 m"
+  ],
+  [
+   441.06,
+   "navigation to the table failed"
+  ],
+  [
+   441.06,
+   "dish 1: blocked where the robot stands, waiting 10 s"
+  ],
+  [
+   451.06,
+   "dish 1 (cup, 0.41 kg) from pose S -> slot 5"
+  ],
+  [
+   461.06,
+   "base planning failed; agents near start/goal: none"
+  ],
+  [
+   461.06,
+   "navigation to the table failed"
+  ],
+  [
+   461.06,
+   "dish 1: blocked where the robot stands, waiting 10 s"
+  ],
+  [
+   471.06,
+   "dish 1 (cup, 0.41 kg) from pose S -> slot 5"
+  ],
+  [
+   481.06,
+   "base planning failed; agents near start/goal: none"
+  ],
+  [
+   481.06,
+   "navigation to the table failed"
+  ],
+  [
+   481.06,
+   "dish 1: will retry later"
+  ],
+  [
+   481.06,
+   "dish 0 (bowl, 0.85 kg) from pose N -> slot 0"
+  ],
+  [
+   570.34,
+   "base planning failed; agents near start/goal: dog(dog) 0.94 m"
+  ],
+  [
+   570.34,
+   "navigation to the dishwasher blocked, retry 1"
+  ],
+  [
+   580.38,
+   "base planning failed; agents near start/goal: dog(dog) 1.17 m"
+  ],
+  [
+   580.38,
+   "navigation to the dishwasher blocked, retry 2"
+  ],
+  [
+   600.0,
+   "nav ended FAILED goal (err 2.283 m)"
+  ],
+  [
+   600.0,
+   "navigation to the dishwasher blocked, retry 3"
+  ],
+  [
+   600.0,
+   "navigation to the dishwasher failed"
+  ],
+  [
+   600.0,
+   "arm path (free) timed out: tau -0.0/1.9, |q - q_d| 0.000"
+  ],
+  [
+   600.0,
+   "arm recovery to tuck failed"
+  ]
+ ],
+ "wall_total": 1135.1258916854858
+}

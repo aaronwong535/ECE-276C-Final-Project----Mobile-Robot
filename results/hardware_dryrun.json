@@ -1,0 +1,31 @@
+{
+ "backend": "fake_marrakesh",
+ "shots": 1024,
+ "workloads": {
+  "table": {
+   "instances": 6,
+   "qubits": 16,
+   "two_qubit_mean": 146.0,
+   "depth_mean": 168.66666666666666
+  },
+  "rack": {
+   "instances": 6,
+   "qubits": 18,
+   "two_qubit_mean": 314.1666666666667,
+   "depth_mean": 306.1666666666667
+  },
+  "ik": {
+   "instances": 6,
+   "qubits": 12,
+   "two_qubit_mean": 119.83333333333333,
+   "depth_mean": 200.83333333333334
+  },
+  "kernel": {
+   "instances": 40,
+   "qubits": 8,
+   "two_qubit_mean": 26.0,
+   "depth_mean": 101.525
+  }
+ },
+ "estimated_qpu_seconds": 25.748
+}

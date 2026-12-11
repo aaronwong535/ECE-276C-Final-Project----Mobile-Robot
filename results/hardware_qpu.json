@@ -1,0 +1,1461 @@
+{
+ "tag": "qpu",
+ "profile": "showcase",
+ "created": "2026-12-07T22:33:49",
+ "shots": 4096,
+ "calibration": "live",
+ "qpus": [
+  "ibm_kingston",
+  "ibm_fez",
+  "ibm_marrakesh"
+ ],
+ "assignment": {
+  "rack": "ibm_kingston",
+  "table": "ibm_kingston",
+  "ik": "ibm_kingston",
+  "kernel": "ibm_fez"
+ },
+ "dynamical_decoupling": true,
+ "twirling": false,
+ "rep_delay_us": {
+  "ibm_kingston": 250.0,
+  "ibm_fez": 250.0,
+  "ibm_marrakesh": 250.0
+ },
+ "workloads": {
+  "table": {
+   "qpu": "ibm_kingston",
+   "p": 1,
+   "instances": 6,
+   "qubits": 16,
+   "two_qubit_mean": 146.0,
+   "depth_mean": 171.33333333333334,
+   "esp": 0.6234762153740606,
+   "esp_by_qpu": {
+    "ibm_kingston": 0.6235839714784935,
+    "ibm_fez": 0.5023888330154976,
+    "ibm_marrakesh": 0.4872235857970583
+   },
+   "two_qubit_by_qpu": {
+    "ibm_kingston": 146,
+    "ibm_fez": 146,
+    "ibm_marrakesh": 146
+   },
+   "p_feasible": 0.5072835286458334,
+   "p_opt": 0.004842122395833333,
+   "p_opt_ideal": 0.011513709167388995,
+   "p_opt_uniform": 0.0009765625,
+   "approx_feasible": 0.7345020156770038,
+   "approx_ideal": 0.7595747877839418,
+   "approx_uniform": 0.5177373133674612,
+   "best_sample_optimal": 1.0,
+   "per_instance": [
+    {
+     "p_feasible": 0.495849609375,
+     "p_opt": 0.0009765625,
+     "p_opt_ideal": 0.004158596642580759,
+     "p_opt_uniform": 0.0009765625,
+     "approx_feasible": 0.6899804276983392,
+     "approx_ideal": 0.710958476912701,
+     "approx_uniform": 0.4463849019304979,
+     "best_sample_optimal": true
+    },
+    {
+     "p_feasible": 0.524658203125,
+     "p_opt": 0.007568359375,
+     "p_opt_ideal": 0.0159657723385072,
+     "p_opt_uniform": 0.0009765625,
+     "approx_feasible": 0.7116325936199622,
+     "approx_ideal": 0.7334472365928675,
+     "approx_uniform": 0.4855801935450879,
+     "best_sample_optimal": true
+    },
+    {
+     "p_feasible": 0.49365234375,
+     "p_opt": 0.00341796875,
+     "p_opt_ideal": 0.008345267730842,
+     "p_opt_uniform": 0.0009765625,
+     "approx_feasible": 0.7047463780189372,
+     "approx_ideal": 0.7343737003706963,
+     "approx_uniform": 0.48459615376972853,
+     "best_sample_optimal": true
+    },
+    {
+     "p_feasible": 0.51171875,
+     "p_opt": 0.00390625,
+     "p_opt_ideal": 0.014768070214705348,
+     "p_opt_uniform": 0.0009765625,
+     "approx_feasible": 0.7445580748179541,
+     "approx_ideal": 0.7797966440300034,
+     "approx_uniform": 0.523210398488529,
+     "best_sample_optimal": true
+    },
+    {
+     "p_feasible": 0.513671875,
+     "p_opt": 0.006103515625,
+     "p_opt_ideal": 0.010782640372216433,
+     "p_opt_uniform": 0.0009765625,
+     "approx_feasible": 0.7841788340552357,
+     "approx_ideal": 0.80969052061856,
+     "approx_uniform": 0.5946956936067714,
+     "best_sample_optimal": true
+    },
+    {
+     "p_feasible": 0.504150390625,
+     "p_opt": 0.007080078125,
+     "p_opt_ideal": 0.015061907705482224,
+     "p_opt_uniform": 0.0009765625,
+     "approx_feasible": 0.771915785851594,
+     "approx_ideal": 0.7891821481788232,
+     "approx_uniform": 0.5719565388641527,
+     "best_sample_optimal": true
+    }
+   ]
+  },
+  "rack": {
+   "qpu": "ibm_kingston",
+   "p": 1,
+   "instances": 6,
+   "qubits": 18,
+   "two_qubit_mean": 314.1666666666667,
+   "depth_mean": 302.1666666666667,
+   "esp": 0.4406621124193446,
+   "esp_by_qpu": {
+    "ibm_kingston": 0.46508562112613405,
+    "ibm_fez": 0.32844353151321454,
+    "ibm_marrakesh": 0.3202761752670197
+   },
+   "two_qubit_by_qpu": {
+    "ibm_kingston": 273,
+    "ibm_fez": 273,
+    "ibm_marrakesh": 273
+   },
+   "p_feasible": 0.21150716145833334,
+   "p_opt": 0.001953125,
+   "p_opt_ideal": 0.010970347460448072,
+   "p_opt_uniform": 0.005401234567901234,
+   "approx_feasible": 0.8577735097895656,
+   "approx_ideal": 0.8747006821023025,
+   "approx_uniform": 0.7771742033434442,
+   "best_sample_optimal": 1.0,
+   "per_instance": [
+    {
+     "p_feasible": 0.2490234375,
+     "p_opt": 0.00146484375,
+     "p_opt_ideal": 0.008999200730259173,
+     "p_opt_uniform": 0.004629629629629629,
+     "approx_feasible": 0.8634003324749494,
+     "approx_ideal": 0.875911237866883,
+     "approx_uniform": 0.8201258156353162,
+     "best_sample_optimal": true
+    },
+    {
+     "p_feasible": 0.153564453125,
+     "p_opt": 0.00146484375,
+     "p_opt_ideal": 0.010555388117909032,
+     "p_opt_uniform": 0.004629629629629629,
+     "approx_feasible": 0.8686651457938238,
+     "approx_ideal": 0.8855274720399596,
+     "approx_uniform": 0.7791839136615882,
+     "best_sample_optimal": true
+    },
+    {
+     "p_feasible": 0.2509765625,
+     "p_opt": 0.001953125,
+     "p_opt_ideal": 0.011521641804141985,
+     "p_opt_uniform": 0.004629629629629629,
+     "approx_feasible": 0.8590796933631503,
+     "approx_ideal": 0.8837755981895478,
+     "approx_uniform": 0.7537344772381545,
+     "best_sample_optimal": true
+    },
+    {
+     "p_feasible": 0.21044921875,
+     "p_opt": 0.001220703125,
+     "p_opt_ideal": 0.007014364026276561,
+     "p_opt_uniform": 0.004629629629629629,
+     "approx_feasible": 0.8696447936606294,
+     "approx_ideal": 0.8795056394227319,
+     "approx_uniform": 0.7799293497984623,
+     "best_sample_optimal": true
+    },
+    {
+     "p_feasible": 0.179443359375,
+     "p_opt": 0.002197265625,
+     "p_opt_ideal": 0.013108173031455382,
+     "p_opt_uniform": 0.004629629629629629,
+     "approx_feasible": 0.8117544604982567,
+     "approx_ideal": 0.8219404762901925,
+     "approx_uniform": 0.7127364799137997,
+     "best_sample_optimal": true
+    },
+    {
+     "p_feasible": 0.2255859375,
+     "p_opt": 0.00341796875,
+     "p_opt_ideal": 0.01462331705264629,
+     "p_opt_uniform": 0.009259259259259259,
+     "approx_feasible": 0.8740966329465837,
+     "approx_ideal": 0.9015436688044999,
+     "approx_uniform": 0.8173351838133441,
+     "best_sample_optimal": true
+    }
+   ]
+  },
+  "ik": {
+   "qpu": "ibm_kingston",
+   "p": 1,
+   "instances": 6,
+   "qubits": 12,
+   "two_qubit_mean": 120.83333333333333,
+   "depth_mean": 209.0,
+   "esp": 0.6935128700595189,
+   "esp_by_qpu": {
+    "ibm_kingston": 0.672774518429922,
+    "ibm_fez": 0.6173733582722989,
+    "ibm_marrakesh": 0.5710483263774384
+   },
+   "two_qubit_by_qpu": {
+    "ibm_kingston": 137,
+    "ibm_fez": 137,
+    "ibm_marrakesh": 137
+   },
+   "p_feasible": 0.4626871744791667,
+   "p_opt": 0.038045247395833336,
+   "p_opt_ideal": 0.08260764209121818,
+   "p_opt_uniform": 0.015625,
+   "approx_feasible": 0.8060027344765585,
+   "approx_ideal": 0.8245342240424125,
+   "approx_uniform": 0.49765880031801807,
+   "best_sample_optimal": 1.0,
+   "per_instance": [
+    {
+     "p_feasible": 0.421142578125,
+     "p_opt": 0.026611328125,
+     "p_opt_ideal": 0.07001971471058258,
+     "p_opt_uniform": 0.015625,
+     "approx_feasible": 0.8047074006520969,
+     "approx_ideal": 0.8166489250064849,
+     "approx_uniform": 0.4971605194327527,
+     "best_sample_optimal": true
+    },
+    {
+     "p_feasible": 0.458984375,
+     "p_opt": 0.04833984375,
+     "p_opt_ideal": 0.08487899614011707,
+     "p_opt_uniform": 0.015625,
+     "approx_feasible": 0.825475800839536,
+     "approx_ideal": 0.8495905713812556,
+     "approx_uniform": 0.501680243198881,
+     "best_sample_optimal": true
+    },
+    {
+     "p_feasible": 0.562255859375,
+     "p_opt": 0.053955078125,
+     "p_opt_ideal": 0.09283828959377652,
+     "p_opt_uniform": 0.015625,
+     "approx_feasible": 0.7717253085685631,
+     "approx_ideal": 0.7836476101579224,
+     "approx_uniform": 0.4973353913033857,
+     "best_sample_optimal": true
+    },
+    {
+     "p_feasible": 0.453857421875,
+     "p_opt": 0.036865234375,
+     "p_opt_ideal": 0.08339242534919711,
+     "p_opt_uniform": 0.015625,
+     "approx_feasible": 0.8220543813294149,
+     "approx_ideal": 0.8456932916844307,
+     "approx_uniform": 0.49757349097630177,
+     "best_sample_optimal": true
+    },
+    {
+     "p_feasible": 0.4423828125,
+     "p_opt": 0.03515625,
+     "p_opt_ideal": 0.08332832793139172,
+     "p_opt_uniform": 0.015625,
+     "approx_feasible": 0.8286351941285799,
+     "approx_ideal": 0.8417047881669378,
+     "approx_uniform": 0.49793176885601015,
+     "best_sample_optimal": true
+    },
+    {
+     "p_feasible": 0.4375,
+     "p_opt": 0.02734375,
+     "p_opt_ideal": 0.08118809882224412,
+     "p_opt_uniform": 0.015625,
+     "approx_feasible": 0.7834183213411597,
+     "approx_ideal": 0.8099201578574439,
+     "approx_uniform": 0.4942713881407767,
+     "best_sample_optimal": true
+    }
+   ]
+  },
+  "kernel": {
+   "qpu": "ibm_fez",
+   "p": null,
+   "instances": 40,
+   "qubits": 8,
+   "two_qubit_mean": 26.0,
+   "depth_mean": 101.4,
+   "esp": 0.8750947369357107,
+   "esp_by_qpu": {
+    "ibm_kingston": 0.8912380895810411,
+    "ibm_fez": 0.8750121337794768,
+    "ibm_marrakesh": 0.8570556152569734
+   },
+   "two_qubit_by_qpu": {
+    "ibm_kingston": 26,
+    "ibm_fez": 26,
+    "ibm_marrakesh": 26
+   },
+   "kernel_mae": 0.005243788886426295,
+   "mean_kernel": 0.019968280659554704,
+   "kernel_mae_large": 0.0853443509498753,
+   "kernel_ratio_large": 0.7368822568142435,
+   "n_large": 1,
+   "corr": 0.9942260532472827,
+   "mitigated": {
+    "kernel_mae": 0.004996311813263579,
+    "mean_kernel": 0.019968280659554704,
+    "kernel_mae_large": 0.07839539851816357,
+    "kernel_ratio_large": 0.7583059674756676,
+    "n_large": 1,
+    "corr": 0.9952075417339986
+   },
+   "pairs": [
+    [
+     4.474674764703773e-06,
+     0.000244140625,
+     0.0002361856960505212
+    ],
+    [
+     0.0057893818938869095,
+     0.0048828125,
+     0.00472410992769406
+    ],
+    [
+     0.0017319893386040731,
+     0.00146484375,
+     0.001359741846503761
+    ],
+    [
+     0.0003734200527454534,
+     0.000732421875,
+     0.0005922796178939477
+    ],
+    [
+     0.002956484307285565,
+     0.005126953125,
+     0.004937365850739725
+    ],
+    [
+     0.005574878213214893,
+     0.0048828125,
+     0.0035892679485468796
+    ],
+    [
+     0.0006257135337494458,
+     0.0009765625,
+     0.0009023439301463871
+    ],
+    [
+     0.0012636941038473995,
+     0.001708984375,
+     0.0015413214624686348
+    ],
+    [
+     0.0017118377848872742,
+     0.00244140625,
+     0.002248496598560911
+    ],
+    [
+     0.0017910246039346694,
+     0.003173828125,
+     0.0028612274510218067
+    ],
+    [
+     0.014322507886684434,
+     0.0126953125,
+     0.011571135183758123
+    ],
+    [
+     0.00044424432429324796,
+     0.000244140625,
+     0.00011867438592280278
+    ],
+    [
+     0.004015254874416321,
+     0.002197265625,
+     0.0016716786740353625
+    ],
+    [
+     0.004132128539412519,
+     0.005126953125,
+     0.005052587124767206
+    ],
+    [
+     3.2960691120078724e-05,
+     0.000244140625,
+     0.00015571947796399227
+    ],
+    [
+     8.769741817216282e-05,
+     0.000244140625,
+     0.00016463772830954367
+    ],
+    [
+     0.0005425740803912634,
+     0.001708984375,
+     0.001386181146311601
+    ],
+    [
+     0.000867176731622678,
+     0.001220703125,
+     0.0011085157384653564
+    ],
+    [
+     0.0011386722542981698,
+     0.000732421875,
+     0.0006901306301255846
+    ],
+    [
+     0.004714347690818166,
+     0.00634765625,
+     0.006131554216630254
+    ],
+    [
+     0.027032477603348797,
+     0.04296875,
+     0.03682601612284335
+    ],
+    [
+     0.0008261364065417218,
+     0.0029296875,
+     0.0024307194844690556
+    ],
+    [
+     0.05322700678528826,
+     0.050048828125,
+     0.050877461454843974
+    ],
+    [
+     0.0009316287942291947,
+     0.001953125,
+     0.001514212918941742
+    ],
+    [
+     0.03322001566212099,
+     0.02978515625,
+     0.02991006402840235
+    ],
+    [
+     0.09649743546346472,
+     0.072021484375,
+     0.07356987852352935
+    ],
+    [
+     0.07836544384900336,
+     0.053466796875,
+     0.04856337535353959
+    ],
+    [
+     0.3243580228248753,
+     0.239013671875,
+     0.24596262430671173
+    ],
+    [
+     0.027267316728918835,
+     0.01953125,
+     0.015976384432864095
+    ],
+    [
+     0.0036353679479221935,
+     0.005615234375,
+     0.004276378450208956
+    ],
+    [
+     0.02005220922008344,
+     0.022705078125,
+     0.022920681015781288
+    ],
+    [
+     0.002337215806549726,
+     0.006591796875,
+     0.005137193338698605
+    ],
+    [
+     0.003634000830676474,
+     0.005615234375,
+     0.004864595554096087
+    ],
+    [
+     0.0007140306137665734,
+     0.001708984375,
+     0.0014475939423543168
+    ],
+    [
+     0.00025831480066046007,
+     0.000732421875,
+     0.0004940084413097922
+    ],
+    [
+     0.049714272622454946,
+     0.04443359375,
+     0.0445600026321261
+    ],
+    [
+     0.0025436173978465528,
+     0.0068359375,
+     0.0058747816469018315
+    ],
+    [
+     0.00596264351059559,
+     0.005126953125,
+     0.004229151557228328
+    ],
+    [
+     0.015312042846881613,
+     0.015625,
+     0.013982388448742049
+    ],
+    [
+     0.0007215636688101027,
+     0.003173828125,
+     0.0029529131343673442
+    ]
+   ]
+  },
+  "table_p2": {
+   "qpu": "ibm_kingston",
+   "p": 2,
+   "instances": 6,
+   "qubits": 16,
+   "two_qubit_mean": 290.0,
+   "depth_mean": 296.0,
+   "esp": 0.4838830061110946,
+   "p_feasible": 0.3686930338541667,
+   "p_opt": 0.005818684895833333,
+   "p_opt_ideal": 0.019205982804628235,
+   "p_opt_uniform": 0.0009765625,
+   "approx_feasible": 0.791822013174893,
+   "approx_ideal": 0.8337134814705746,
+   "approx_uniform": 0.5177373133674612,
+   "best_sample_optimal": 1.0,
+   "per_instance": [
+    {
+     "p_feasible": 0.389892578125,
+     "p_opt": 0.003173828125,
+     "p_opt_ideal": 0.008570738697750714,
+     "p_opt_uniform": 0.0009765625,
+     "approx_feasible": 0.7214303818054275,
+     "approx_ideal": 0.757012133796365,
+     "approx_uniform": 0.4463849019304979,
+     "best_sample_optimal": true
+    },
+    {
+     "p_feasible": 0.345458984375,
+     "p_opt": 0.00634765625,
+     "p_opt_ideal": 0.023685240984974723,
+     "p_opt_uniform": 0.0009765625,
+     "approx_feasible": 0.8103578605231587,
+     "approx_ideal": 0.8512570610946961,
+     "approx_uniform": 0.4855801935450879,
+     "best_sample_optimal": true
+    },
+    {
+     "p_feasible": 0.3779296875,
+     "p_opt": 0.004150390625,
+     "p_opt_ideal": 0.016842316433182583,
+     "p_opt_uniform": 0.0009765625,
+     "approx_feasible": 0.7705246596020766,
+     "approx_ideal": 0.81513050652123,
+     "approx_uniform": 0.48459615376972853,
+     "best_sample_optimal": true
+    },
+    {
+     "p_feasible": 0.358642578125,
+     "p_opt": 0.006591796875,
+     "p_opt_ideal": 0.018726134565686087,
+     "p_opt_uniform": 0.0009765625,
+     "approx_feasible": 0.8184920411756628,
+     "approx_ideal": 0.8657659818293472,
+     "approx_uniform": 0.523210398488529,
+     "best_sample_optimal": true
+    },
+    {
+     "p_feasible": 0.371337890625,
+     "p_opt": 0.009765625,
+     "p_opt_ideal": 0.0313859707317584,
+     "p_opt_uniform": 0.0009765625,
+     "approx_feasible": 0.8205226012352669,
+     "approx_ideal": 0.8496180436212001,
+     "approx_uniform": 0.5946956936067714,
+     "best_sample_optimal": true
+    },
+    {
+     "p_feasible": 0.368896484375,
+     "p_opt": 0.0048828125,
+     "p_opt_ideal": 0.016025495414416904,
+     "p_opt_uniform": 0.0009765625,
+     "approx_feasible": 0.8096045347077658,
+     "approx_ideal": 0.8634971619606091,
+     "approx_uniform": 0.5719565388641527,
+     "best_sample_optimal": true
+    }
+   ]
+  },
+  "ik_p2": {
+   "qpu": "ibm_kingston",
+   "p": 2,
+   "instances": 6,
+   "qubits": 12,
+   "two_qubit_mean": 249.0,
+   "depth_mean": 324.1666666666667,
+   "esp": 0.5443183188380829,
+   "p_feasible": 0.3549397786458333,
+   "p_opt": 0.039876302083333336,
+   "p_opt_ideal": 0.11871576646397408,
+   "p_opt_uniform": 0.015625,
+   "approx_feasible": 0.8356743790080654,
+   "approx_ideal": 0.8758573860753694,
+   "approx_uniform": 0.49765880031801807,
+   "best_sample_optimal": 1.0,
+   "per_instance": [
+    {
+     "p_feasible": 0.29931640625,
+     "p_opt": 0.0361328125,
+     "p_opt_ideal": 0.11891092396112418,
+     "p_opt_uniform": 0.015625,
+     "approx_feasible": 0.857405945792512,
+     "approx_ideal": 0.8895366996873787,
+     "approx_uniform": 0.4971605194327527,
+     "best_sample_optimal": true
+    },
+    {
+     "p_feasible": 0.37255859375,
+     "p_opt": 0.042236328125,
+     "p_opt_ideal": 0.11827979342331527,
+     "p_opt_uniform": 0.015625,
+     "approx_feasible": 0.83863876739613,
+     "approx_ideal": 0.8849094933130791,
+     "approx_uniform": 0.501680243198881,
+     "best_sample_optimal": true
+    },
+    {
+     "p_feasible": 0.438232421875,
+     "p_opt": 0.04296875,
+     "p_opt_ideal": 0.1162191342137549,
+     "p_opt_uniform": 0.015625,
+     "approx_feasible": 0.8139043370310959,
+     "approx_ideal": 0.8349890701870312,
+     "approx_uniform": 0.4973353913033857,
+     "best_sample_optimal": true
+    },
+    {
+     "p_feasible": 0.36181640625,
+     "p_opt": 0.04052734375,
+     "p_opt_ideal": 0.11481896787357058,
+     "p_opt_uniform": 0.015625,
+     "approx_feasible": 0.8277348006154915,
+     "approx_ideal": 0.8855167567019794,
+     "approx_uniform": 0.49757349097630177,
+     "best_sample_optimal": true
+    },
+    {
+     "p_feasible": 0.367919921875,
+     "p_opt": 0.038330078125,
+     "p_opt_ideal": 0.11211511610827465,
+     "p_opt_uniform": 0.015625,
+     "approx_feasible": 0.911006333057845,
+     "approx_ideal": 0.9540741459367564,
+     "approx_uniform": 0.49793176885601015,
+     "best_sample_optimal": true
+    },
+    {
+     "p_feasible": 0.289794921875,
+     "p_opt": 0.0390625,
+     "p_opt_ideal": 0.13195066320380486,
+     "p_opt_uniform": 0.015625,
+     "approx_feasible": 0.7653560901553177,
+     "approx_ideal": 0.806118150625992,
+     "approx_uniform": 0.4942713881407767,
+     "best_sample_optimal": true
+    }
+   ]
+  }
+ },
+ "decisions": {
+  "table": {
+   "summary": {
+    "instances": 6,
+    "baseline": "greedy pose",
+    "qpu_optimal": 6,
+    "baseline_optimal": 6,
+    "qpu_better": 0,
+    "qpu_equal": 6,
+    "qpu_worse": 0,
+    "mean_qpu_gap": 0.0,
+    "mean_baseline_gap": 0.0,
+    "median_samples_for_95pct": 628.0,
+    "median_samples_for_95pct_uniform": 3067.0
+   },
+   "per_instance": [
+    {
+     "layout": 1000,
+     "optimum": 91.91077626205686,
+     "baseline": 91.91077626205686,
+     "qpu": 91.91077626205686,
+     "qpu_gap": 0.0,
+     "baseline_gap": 0.0,
+     "qpu_optimal": true,
+     "baseline_optimal": true,
+     "qpu_better": false,
+     "qpu_worse": false,
+     "samples_for_95pct": 3067,
+     "samples_for_95pct_uniform": 3067
+    },
+    {
+     "layout": 1001,
+     "optimum": 80.379833936459,
+     "baseline": 80.379833936459,
+     "qpu": 80.379833936459,
+     "qpu_gap": 0.0,
+     "baseline_gap": 0.0,
+     "qpu_optimal": true,
+     "baseline_optimal": true,
+     "qpu_better": false,
+     "qpu_worse": false,
+     "samples_for_95pct": 395,
+     "samples_for_95pct_uniform": 3067
+    },
+    {
+     "layout": 1002,
+     "optimum": 88.80870502045397,
+     "baseline": 88.80870502045397,
+     "qpu": 88.80870502045397,
+     "qpu_gap": 0.0,
+     "baseline_gap": 0.0,
+     "qpu_optimal": true,
+     "baseline_optimal": true,
+     "qpu_better": false,
+     "qpu_worse": false,
+     "samples_for_95pct": 875,
+     "samples_for_95pct_uniform": 3067
+    },
+    {
+     "layout": 1003,
+     "optimum": 79.52887350458752,
+     "baseline": 79.52887350458752,
+     "qpu": 79.52887350458752,
+     "qpu_gap": 0.0,
+     "baseline_gap": 0.0,
+     "qpu_optimal": true,
+     "baseline_optimal": true,
+     "qpu_better": false,
+     "qpu_worse": false,
+     "samples_for_95pct": 766,
+     "samples_for_95pct_uniform": 3067
+    },
+    {
+     "layout": 1004,
+     "optimum": 90.71120789195592,
+     "baseline": 90.71120789195592,
+     "qpu": 90.71120789195592,
+     "qpu_gap": 0.0,
+     "baseline_gap": 0.0,
+     "qpu_optimal": true,
+     "baseline_optimal": true,
+     "qpu_better": false,
+     "qpu_worse": false,
+     "samples_for_95pct": 490,
+     "samples_for_95pct_uniform": 3067
+    },
+    {
+     "layout": 1005,
+     "optimum": 79.87637145742141,
+     "baseline": 79.87637145742141,
+     "qpu": 79.87637145742141,
+     "qpu_gap": 0.0,
+     "baseline_gap": 0.0,
+     "qpu_optimal": true,
+     "baseline_optimal": true,
+     "qpu_better": false,
+     "qpu_worse": false,
+     "samples_for_95pct": 422,
+     "samples_for_95pct_uniform": 3067
+    }
+   ]
+  },
+  "rack": {
+   "summary": {
+    "instances": 6,
+    "baseline": "greedy slot",
+    "qpu_optimal": 6,
+    "baseline_optimal": 0,
+    "qpu_better": 6,
+    "qpu_equal": 0,
+    "qpu_worse": 0,
+    "mean_qpu_gap": 0.0,
+    "mean_baseline_gap": 0.3335313805237176,
+    "median_samples_for_95pct": 1788.5,
+    "median_samples_for_95pct_uniform": 646.0
+   },
+   "per_instance": [
+    {
+     "layout": 1000,
+     "optimum": 22.59563743694245,
+     "baseline": 26.263430771714262,
+     "qpu": 22.59563743694245,
+     "qpu_gap": 0.0,
+     "baseline_gap": 0.1623230743105835,
+     "qpu_optimal": true,
+     "baseline_optimal": false,
+     "qpu_better": true,
+     "qpu_worse": false,
+     "samples_for_95pct": 2044,
+     "samples_for_95pct_uniform": 646
+    },
+    {
+     "layout": 1001,
+     "optimum": 22.59563743694245,
+     "baseline": 26.1598590958142,
+     "qpu": 22.59563743694245,
+     "qpu_gap": 0.0,
+     "baseline_gap": 0.15773937198357013,
+     "qpu_optimal": true,
+     "baseline_optimal": false,
+     "qpu_better": true,
+     "qpu_worse": false,
+     "samples_for_95pct": 2044,
+     "samples_for_95pct_uniform": 646
+    },
+    {
+     "layout": 1002,
+     "optimum": 22.94375423238544,
+     "baseline": 26.37183178246652,
+     "qpu": 22.94375423238544,
+     "qpu_gap": 0.0,
+     "baseline_gap": 0.14941223286127675,
+     "qpu_optimal": true,
+     "baseline_optimal": false,
+     "qpu_better": true,
+     "qpu_worse": false,
+     "samples_for_95pct": 1533,
+     "samples_for_95pct_uniform": 646
+    },
+    {
+     "layout": 1003,
+     "optimum": 22.88007975608772,
+     "baseline": 26.13822614622198,
+     "qpu": 22.88007975608772,
+     "qpu_gap": 0.0,
+     "baseline_gap": 0.142401006677757,
+     "qpu_optimal": true,
+     "baseline_optimal": false,
+     "qpu_better": true,
+     "qpu_worse": false,
+     "samples_for_95pct": 2453,
+     "samples_for_95pct_uniform": 646
+    },
+    {
+     "layout": 1004,
+     "optimum": 22.94375423238544,
+     "baseline": 51.37047389346995,
+     "qpu": 22.94375423238544,
+     "qpu_gap": 0.0,
+     "baseline_gap": 1.2389742050566328,
+     "qpu_optimal": true,
+     "baseline_optimal": false,
+     "qpu_better": true,
+     "qpu_worse": false,
+     "samples_for_95pct": 1362,
+     "samples_for_95pct_uniform": 646
+    },
+    {
+     "layout": 1005,
+     "optimum": 24.57244946250097,
+     "baseline": 28.26663200839882,
+     "qpu": 24.57244946250097,
+     "qpu_gap": 0.0,
+     "baseline_gap": 0.15033839225248558,
+     "qpu_optimal": true,
+     "baseline_optimal": false,
+     "qpu_better": true,
+     "qpu_worse": false,
+     "samples_for_95pct": 875,
+     "samples_for_95pct_uniform": 323
+    }
+   ]
+  },
+  "ik": {
+   "summary": {
+    "instances": 6,
+    "baseline": "nearest IK",
+    "qpu_optimal": 6,
+    "baseline_optimal": 1,
+    "qpu_better": 5,
+    "qpu_equal": 1,
+    "qpu_worse": 0,
+    "mean_qpu_gap": 0.0,
+    "mean_baseline_gap": 0.21650168578609263,
+    "median_samples_for_95pct": 82.0,
+    "median_samples_for_95pct_uniform": 191.0
+   },
+   "per_instance": [
+    {
+     "layout": 1000,
+     "optimum": 24.590689052041384,
+     "baseline": 24.590689052041384,
+     "qpu": 24.590689052041384,
+     "qpu_gap": 0.0,
+     "baseline_gap": 0.0,
+     "qpu_optimal": true,
+     "baseline_optimal": true,
+     "qpu_better": false,
+     "qpu_worse": false,
+     "samples_for_95pct": 112,
+     "samples_for_95pct_uniform": 191
+    },
+    {
+     "layout": 1001,
+     "optimum": 21.762963206168866,
+     "baseline": 22.486598425296,
+     "qpu": 21.762963206168866,
+     "qpu_gap": 0.0,
+     "baseline_gap": 0.03325076701512838,
+     "qpu_optimal": true,
+     "baseline_optimal": false,
+     "qpu_better": true,
+     "qpu_worse": false,
+     "samples_for_95pct": 61,
+     "samples_for_95pct_uniform": 191
+    },
+    {
+     "layout": 1002,
+     "optimum": 21.43099135815322,
+     "baseline": 45.49105798846164,
+     "qpu": 21.43099135815322,
+     "qpu_gap": 0.0,
+     "baseline_gap": 1.1226763255240169,
+     "qpu_optimal": true,
+     "baseline_optimal": false,
+     "qpu_better": true,
+     "qpu_worse": false,
+     "samples_for_95pct": 55,
+     "samples_for_95pct_uniform": 191
+    },
+    {
+     "layout": 1003,
+     "optimum": 21.513693870925955,
+     "baseline": 22.515620783453095,
+     "qpu": 21.513693870925955,
+     "qpu_gap": 0.0,
+     "baseline_gap": 0.046571589171916394,
+     "qpu_optimal": true,
+     "baseline_optimal": false,
+     "qpu_better": true,
+     "qpu_worse": false,
+     "samples_for_95pct": 80,
+     "samples_for_95pct_uniform": 191
+    },
+    {
+     "layout": 1004,
+     "optimum": 23.015061142667868,
+     "baseline": 24.38121253926252,
+     "qpu": 23.015061142667868,
+     "qpu_gap": 0.0,
+     "baseline_gap": 0.059359016607691294,
+     "qpu_optimal": true,
+     "baseline_optimal": false,
+     "qpu_better": true,
+     "qpu_worse": false,
+     "samples_for_95pct": 84,
+     "samples_for_95pct_uniform": 191
+    },
+    {
+     "layout": 1005,
+     "optimum": 19.5473036251731,
+     "baseline": 20.27353318890981,
+     "qpu": 19.5473036251731,
+     "qpu_gap": 0.0,
+     "baseline_gap": 0.03715241639780268,
+     "qpu_optimal": true,
+     "baseline_optimal": false,
+     "qpu_better": true,
+     "qpu_worse": false,
+     "samples_for_95pct": 109,
+     "samples_for_95pct_uniform": 191
+    }
+   ]
+  }
+ },
+ "depth_study": {
+  "table": {
+   "p=1": {
+    "p_feasible": 0.5072835286458334,
+    "p_opt": 0.004842122395833333,
+    "p_opt_ideal": 0.011513709167388995,
+    "approx_feasible": 0.7345020156770038,
+    "approx_ideal": 0.7595747877839418,
+    "two_qubit_mean": 146.0,
+    "esp": 0.6234762153740606
+   },
+   "p=2": {
+    "p_feasible": 0.3686930338541667,
+    "p_opt": 0.005818684895833333,
+    "p_opt_ideal": 0.019205982804628235,
+    "approx_feasible": 0.791822013174893,
+    "approx_ideal": 0.8337134814705746,
+    "two_qubit_mean": 290.0,
+    "esp": 0.4838830061110946
+   }
+  },
+  "ik": {
+   "p=1": {
+    "p_feasible": 0.4626871744791667,
+    "p_opt": 0.038045247395833336,
+    "p_opt_ideal": 0.08260764209121818,
+    "approx_feasible": 0.8060027344765585,
+    "approx_ideal": 0.8245342240424125,
+    "two_qubit_mean": 120.83333333333333,
+    "esp": 0.6935128700595189
+   },
+   "p=2": {
+    "p_feasible": 0.3549397786458333,
+    "p_opt": 0.039876302083333336,
+    "p_opt_ideal": 0.11871576646397408,
+    "approx_feasible": 0.8356743790080654,
+    "approx_ideal": 0.8758573860753694,
+    "two_qubit_mean": 249.0,
+    "esp": 0.5443183188380829
+   }
+  }
+ },
+ "cross_qpu": {
+  "ik": {
+   "instances": 3,
+   "per_qpu": {
+    "ibm_kingston": {
+     "esp": 0.698262367012005,
+     "home": true,
+     "two_qubit_mean": 117.33333333333333,
+     "measured_score": 0.4807942708333333,
+     "p_feasible": 0.4807942708333333,
+     "p_opt": 0.04296875,
+     "p_opt_ideal": 0.08257900014815872,
+     "p_opt_uniform": 0.015625,
+     "approx_feasible": 0.8006361700200654,
+     "approx_ideal": 0.8166290355152209,
+     "approx_uniform": 0.49872538464500654,
+     "best_sample_optimal": 1.0
+    },
+    "ibm_fez": {
+     "esp": 0.6391831107517447,
+     "home": false,
+     "two_qubit_mean": 117.33333333333333,
+     "measured_score": 0.4371744791666667,
+     "p_feasible": 0.4371744791666667,
+     "p_opt": 0.03466796875,
+     "p_opt_ideal": 0.08257900014815872,
+     "p_opt_uniform": 0.015625,
+     "approx_feasible": 0.7914116955193018,
+     "approx_ideal": 0.8166290355152209,
+     "approx_uniform": 0.49872538464500654,
+     "best_sample_optimal": 1.0
+    },
+    "ibm_marrakesh": {
+     "esp": 0.6040510637872544,
+     "home": false,
+     "two_qubit_mean": 117.33333333333333,
+     "measured_score": 0.258056640625,
+     "p_feasible": 0.258056640625,
+     "p_opt": 0.018798828125,
+     "p_opt_ideal": 0.08257900014815872,
+     "p_opt_uniform": 0.015625,
+     "approx_feasible": 0.7713551566803801,
+     "approx_ideal": 0.8166290355152209,
+     "approx_uniform": 0.49872538464500654,
+     "best_sample_optimal": 1.0
+    }
+   },
+   "ranked_by_esp": [
+    "ibm_kingston",
+    "ibm_fez",
+    "ibm_marrakesh"
+   ],
+   "ranked_by_measurement": [
+    "ibm_kingston",
+    "ibm_fez",
+    "ibm_marrakesh"
+   ],
+   "measured_by": "p_feasible",
+   "same_best_qpu": true,
+   "same_order": true
+  },
+  "table": {
+   "instances": 3,
+   "per_qpu": {
+    "ibm_kingston": {
+     "esp": 0.6234622800376698,
+     "home": true,
+     "two_qubit_mean": 146.0,
+     "measured_score": 0.5047200520833334,
+     "p_feasible": 0.5047200520833334,
+     "p_opt": 0.003987630208333333,
+     "p_opt_ideal": 0.009489878903976652,
+     "p_opt_uniform": 0.0009765625,
+     "approx_feasible": 0.7021197997790796,
+     "approx_ideal": 0.7262598046254216,
+     "approx_uniform": 0.47218708308177143,
+     "best_sample_optimal": 1.0
+    },
+    "ibm_fez": {
+     "esp": 0.5024057364648851,
+     "home": false,
+     "two_qubit_mean": 146.0,
+     "measured_score": 0.428955078125,
+     "p_feasible": 0.428955078125,
+     "p_opt": 0.0029296875,
+     "p_opt_ideal": 0.009489878903976652,
+     "p_opt_uniform": 0.0009765625,
+     "approx_feasible": 0.6914445990474664,
+     "approx_ideal": 0.7262598046254216,
+     "approx_uniform": 0.47218708308177143,
+     "best_sample_optimal": 1.0
+    },
+    "ibm_marrakesh": {
+     "esp": 0.48681306594766266,
+     "home": false,
+     "two_qubit_mean": 146.0,
+     "measured_score": 0.2683919270833333,
+     "p_feasible": 0.2683919270833333,
+     "p_opt": 0.001708984375,
+     "p_opt_ideal": 0.009489878903976652,
+     "p_opt_uniform": 0.0009765625,
+     "approx_feasible": 0.6535025534186528,
+     "approx_ideal": 0.7262598046254216,
+     "approx_uniform": 0.47218708308177143,
+     "best_sample_optimal": 1.0
+    }
+   },
+   "ranked_by_esp": [
+    "ibm_kingston",
+    "ibm_fez",
+    "ibm_marrakesh"
+   ],
+   "ranked_by_measurement": [
+    "ibm_kingston",
+    "ibm_fez",
+    "ibm_marrakesh"
+   ],
+   "measured_by": "p_feasible",
+   "same_best_qpu": true,
+   "same_order": true
+  },
+  "rack": {
+   "instances": 3,
+   "per_qpu": {
+    "ibm_kingston": {
+     "esp": 0.4437164153185513,
+     "home": true,
+     "two_qubit_mean": 307.3333333333333,
+     "measured_score": 0.21785481770833334,
+     "p_feasible": 0.21785481770833334,
+     "p_opt": 0.0016276041666666667,
+     "p_opt_ideal": 0.010358743550770063,
+     "p_opt_uniform": 0.004629629629629629,
+     "approx_feasible": 0.8637150572106411,
+     "approx_ideal": 0.8817381026987968,
+     "approx_uniform": 0.7843480688450196,
+     "best_sample_optimal": 1.0
+    },
+    "ibm_fez": {
+     "esp": 0.30532849285259517,
+     "home": false,
+     "two_qubit_mean": 307.3333333333333,
+     "measured_score": 0.14778645833333334,
+     "p_feasible": 0.14778645833333334,
+     "p_opt": 0.0009765625,
+     "p_opt_ideal": 0.010358743550770063,
+     "p_opt_uniform": 0.004629629629629629,
+     "approx_feasible": 0.8601636221970925,
+     "approx_ideal": 0.8817381026987968,
+     "approx_uniform": 0.7843480688450196,
+     "best_sample_optimal": 1.0
+    },
+    "ibm_marrakesh": {
+     "esp": 0.2923474300531881,
+     "home": false,
+     "two_qubit_mean": 307.3333333333333,
+     "measured_score": 0.08113606770833333,
+     "p_feasible": 0.08113606770833333,
+     "p_opt": 0.0009765625,
+     "p_opt_ideal": 0.010358743550770063,
+     "p_opt_uniform": 0.004629629629629629,
+     "approx_feasible": 0.8572503882143981,
+     "approx_ideal": 0.8817381026987968,
+     "approx_uniform": 0.7843480688450196,
+     "best_sample_optimal": 1.0
+    }
+   },
+   "ranked_by_esp": [
+    "ibm_kingston",
+    "ibm_fez",
+    "ibm_marrakesh"
+   ],
+   "ranked_by_measurement": [
+    "ibm_kingston",
+    "ibm_fez",
+    "ibm_marrakesh"
+   ],
+   "measured_by": "p_feasible",
+   "same_best_qpu": true,
+   "same_order": true
+  }
+ },
+ "jobs": {
+  "ibm_kingston": {
+   "runs": "table x6, rack x6, ik x6, table_p2 x6, ik_p2 x6",
+   "circuits": 30,
+   "est_qpu_s": 34.388349952000006,
+   "est_qpu_s_conservative": 45.008,
+   "cap_qpu_s": 73,
+   "job_id": "dcbqb8a47qes73bn6a2g",
+   "submitted": "2026-12-07T22:37:21",
+   "qpu_seconds": 35.0,
+   "queue_s": 1.547784,
+   "run_s": 48.867817,
+   "model_exec_s": 32.388349952000006,
+   "created": "2026-12-08T06:37:21.084829+00:00",
+   "running": "2026-12-08T06:37:22.632613+00:00",
+   "finished": "2026-12-08T06:38:11.500430+00:00",
+   "exec_s": 34.226708,
+   "executed_shots": 122880,
+   "overhead_s": 0.7732919999999979,
+   "shot_scale": 1.0567598550319626,
+   "waited_s": 51.71452808380127
+  },
+  "ibm_fez": {
+   "runs": "kernel x40, readout x2 (readout cal.), table x3 (cross-check), rack x3 (cross-check), ik x3 (cross-check)",
+   "circuits": 51,
+   "est_qpu_s": 55.651423232000006,
+   "est_qpu_s_conservative": 75.1136,
+   "cap_qpu_s": 121,
+   "job_id": "dcbqb8kaia7s73ete0o0",
+   "submitted": "2026-12-07T22:37:22",
+   "qpu_seconds": 57.0,
+   "queue_s": 1.260096,
+   "run_s": 70.403915,
+   "model_exec_s": 53.651423232000006,
+   "created": "2026-12-08T06:37:22.844572+00:00",
+   "running": "2026-12-08T06:37:24.104668+00:00",
+   "finished": "2026-12-08T06:38:34.508583+00:00",
+   "exec_s": 58.984514,
+   "executed_shots": 208896,
+   "overhead_s": 0.0,
+   "shot_scale": 1.09940259636615,
+   "waited_s": 21.74377155303955
+  },
+  "ibm_marrakesh": {
+   "runs": "table x3 (cross-check), rack x3 (cross-check), ik x3 (cross-check)",
+   "circuits": 9,
+   "est_qpu_s": 11.720561664,
+   "est_qpu_s_conservative": 14.9024,
+   "cap_qpu_s": 45,
+   "job_id": "dcbqb8q47qes73bn6a60",
+   "submitted": "2026-12-07T22:37:24",
+   "qpu_seconds": 12.0,
+   "queue_s": 1.233002,
+   "run_s": 18.621155,
+   "model_exec_s": 9.720561664,
+   "created": "2026-12-08T06:37:24.160830+00:00",
+   "running": "2026-12-08T06:37:25.393832+00:00",
+   "finished": "2026-12-08T06:37:44.014987+00:00",
+   "exec_s": 14.236575,
+   "executed_shots": 36864,
+   "overhead_s": 0.0,
+   "shot_scale": 1.464583579848581,
+   "waited_s": 1.1763372421264648
+  }
+ },
+ "probes": [
+  {
+   "call": 1,
+   "job_id": "dcbqbs4aia7s73ete1g0",
+   "wall_s": 7.426327466964722,
+   "qpu_seconds": 2,
+   "queue_s": 1.478488,
+   "cap_qpu_s": 15,
+   "chain_optimal": true,
+   "chain_gap": 0.0,
+   "baseline_gap": 0.0
+  },
+  {
+   "call": 2,
+   "job_id": "dcbqbtso36ts73d66b3g",
+   "wall_s": 22.209943056106567,
+   "qpu_seconds": 2,
+   "queue_s": 1.202705,
+   "cap_qpu_s": 15,
+   "chain_optimal": true,
+   "chain_gap": 0.0,
+   "baseline_gap": 0.0
+  },
+  {
+   "call": 3,
+   "job_id": "dcbqc3kaia7s73ete1rg",
+   "wall_s": 9.37696623802185,
+   "qpu_seconds": 2.0,
+   "queue_s": 1.868074,
+   "cap_qpu_s": 15,
+   "chain_optimal": true,
+   "chain_gap": 0.0,
+   "baseline_gap": 0.0
+  }
+ ],
+ "estimated_qpu_seconds": 108.16457318400002,
+ "estimated_qpu_seconds_conservative": 141.5616,
+ "decision_rates": {
+  "per_workload": {
+   "table": {
+    "decision": "task plan, table side",
+    "qpu": "ibm_kingston",
+    "circuits": 1,
+    "shots": 1024,
+    "seconds_per_call": 1.0549149957413235,
+    "overhead_s": 0.7732919999999979,
+    "seconds_per_shot": 0.00027502245677863833,
+    "max_rate_hz": 0.947943677013774,
+    "queue_s": 1.547784,
+    "wall_s_per_call": null,
+    "max_rate_hz_wall_clock": null,
+    "fits_step": {
+     "100 Hz": false,
+     "50 Hz": false,
+     "25 Hz": false
+    },
+    "needed": "once per table layout",
+    "runs_at_hz": 0.0016666666666666668,
+    "verdict": "on the QPU once per table layout: 1.1 s of the 600 s available",
+    "source": "measured in the main job"
+   },
+   "rack": {
+    "decision": "task plan, rack side",
+    "qpu": "ibm_kingston",
+    "circuits": 1,
+    "shots": 1024,
+    "seconds_per_call": 1.0606920848807597,
+    "overhead_s": 0.7732919999999979,
+    "seconds_per_shot": 0.00028066414539136894,
+    "max_rate_hz": 0.9427806752347148,
+    "queue_s": 1.547784,
+    "wall_s_per_call": null,
+    "max_rate_hz_wall_clock": null,
+    "fits_step": {
+     "100 Hz": false,
+     "50 Hz": false,
+     "25 Hz": false
+    },
+    "needed": "once per table layout",
+    "runs_at_hz": 0.0016666666666666668,
+    "verdict": "on the QPU once per table layout: 1.1 s of the 600 s available",
+    "source": "measured in the main job"
+   },
+   "ik": {
+    "decision": "IK selection before each pick",
+    "qpu": "ibm_kingston",
+    "circuits": 1,
+    "shots": 512,
+    "seconds_per_call": 2.0,
+    "overhead_s": 0.7732919999999979,
+    "seconds_per_shot": 0.000276301840709797,
+    "max_rate_hz": 0.5,
+    "queue_s": 1.547784,
+    "wall_s_per_call": 13.004412253697714,
+    "max_rate_hz_wall_clock": 0.07689697777119124,
+    "fits_step": {
+     "100 Hz": false,
+     "50 Hz": false,
+     "25 Hz": false
+    },
+    "needed": "once per dish trip (~60 s)",
+    "runs_at_hz": 0.016666666666666666,
+    "verdict": "on the QPU once per dish trip (~60 s): 2.0 s of the 60 s available",
+    "source": "measured: 3 single-decision jobs"
+   },
+   "kernel": {
+    "decision": "residual-GP feed-forward, Nystrom kernel (6 joints x 16 circuits)",
+    "qpu": "ibm_fez",
+    "circuits": 96,
+    "shots": 200,
+    "seconds_per_call": 5.407161006434937,
+    "overhead_s": 0.0,
+    "seconds_per_shot": 0.000281622969085153,
+    "max_rate_hz": 0.18493993406335102,
+    "queue_s": 1.260096,
+    "wall_s_per_call": null,
+    "max_rate_hz_wall_clock": null,
+    "fits_step": {
+     "100 Hz": false,
+     "50 Hz": false,
+     "25 Hz": false
+    },
+    "needed": "every decision step",
+    "runs_at_hz": null,
+    "verdict": "stays classical in the decision step (the QPU could refresh it every 5.4 s at most)",
+    "source": "measured in the main job"
+   }
+  },
+  "summary": {
+   "fastest_quantum_call_hz": 0.947943677013774,
+   "fastest_call_s": 1.0549149957413235,
+   "decision_step_hz": 50.0,
+   "qpu_inside_decision_step": false,
+   "reason": "the fastest QPU call takes 1.05 s (0.95 Hz), 26x a 25 Hz step (40 ms): the decision step stays classical at 50 Hz and the QPU answers asynchronously (task plan, IK selection) at most at 0.95 Hz",
+   "source": "measured",
+   "closed_loop": {
+    "calls": 3,
+    "wall_s": 39.01323676109314,
+    "decisions_per_minute": 4.613818666271475,
+    "note": "IK decision submitted again as soon as the previous answer arrived (submit -> answer, queue included): what the robot would get"
+   }
+  }
+ },
+ "kernel_readout": {
+  "122": {
+   "p_read1_prep0": 0.00390625,
+   "p_read0_prep1": 0.00537109375
+  },
+  "123": {
+   "p_read1_prep0": 0.00146484375,
+   "p_read0_prep1": 0.012451171875
+  },
+  "136": {
+   "p_read1_prep0": 0.005859375,
+   "p_read0_prep1": 0.013916015625
+  },
+  "143": {
+   "p_read1_prep0": 0.00537109375,
+   "p_read0_prep1": 0.007080078125
+  },
+  "144": {
+   "p_read1_prep0": 0.001953125,
+   "p_read0_prep1": 0.004638671875
+  },
+  "145": {
+   "p_read1_prep0": 0.01123046875,
+   "p_read0_prep1": 0.024658203125
+  },
+  "146": {
+   "p_read1_prep0": 0.0048828125,
+   "p_read0_prep1": 0.01318359375
+  },
+  "147": {
+   "p_read1_prep0": 0.00048828125,
+   "p_read0_prep1": 0.0166015625
+  }
+ },
+ "qpu_seconds_used": 110.0,
+ "qpu_seconds_left_after": 301.0,
+ "total_wall": 371.65984749794006
+}

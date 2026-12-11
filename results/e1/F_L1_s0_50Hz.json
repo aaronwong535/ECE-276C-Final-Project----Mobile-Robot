@@ -1,0 +1,296 @@
+{
+ "config": "F",
+ "seed": 0,
+ "layout": 1,
+ "step_hz": 50.0,
+ "n_dishes": 4,
+ "dishes_done": 3,
+ "success": false,
+ "cycle_time": 574.9400000002282,
+ "wall_time": 1226.4779975414276,
+ "collisions_agent": 0,
+ "collisions_robot_moving": 0,
+ "collisions_static": 0,
+ "min_sep": {
+  "adult": 0.15502193469802178,
+  "adult_seated": 0.37438775036070343,
+  "dog": 0.18881554260670502,
+  "cat": 0.18223850085233814,
+  "vacuum": 0.018195068939364345
+ },
+ "intrusion_time": {
+  "dog": 159.44999999999996,
+  "adult": 46.819999999999254,
+  "adult_seated": 7.22999999999989,
+  "cat": 4.399999999999951,
+  "vacuum": 138.66000000001887
+ },
+ "stops": 1046,
+ "stop_time": 161.90000000000902,
+ "wait_time": 90.0,
+ "replans": 113,
+ "plan_calls": 282,
+ "plan_time": 329.7539360523224,
+ "fallbacks": 148,
+ "plan_fail": 250,
+ "tilt_max": 11.94427144334243,
+ "slosh_max": 0.0,
+ "spills": 1,
+ "place_err_mean": 0.008300457011914288,
+ "place_err_max": 0.01792523745593273,
+ "place_force_max": 158.2414990974661,
+ "tcp_err_acc_rms": 0.0011634901863940548,
+ "tcp_err_acc_max": 0.0023833794185836527,
+ "tcp_err_rms": 0.004992696813987608,
+ "base_travel": 43.24197629056666,
+ "arm_travel": 46.62132138990354,
+ "wrist_flips": 1,
+ "gp_evals": 28744,
+ "grasp_fail": 0,
+ "taskplan": {
+  "poses": [
+   "N",
+   "S",
+   "E",
+   "S"
+  ],
+  "slots": [
+   0,
+   5,
+   4,
+   2
+  ],
+  "order": [
+   0,
+   3,
+   2,
+   1
+  ],
+  "table_cost": 138.22196816787516,
+  "rack_cost": 30.883279883078444,
+  "stats": {
+   "table": {
+    "n": 20,
+    "p_opt": 0.006241714651334249,
+    "p_opt_uniform": 0.000244140625,
+    "approx": 0.880506678682401,
+    "gap": 0.0
+   },
+   "rack": {
+    "n": 24,
+    "p_opt": 0.04019444607107775,
+    "p_opt_uniform": 0.0007716049382716049,
+    "approx": 0.9279620627470898,
+    "gap": 0.0
+   },
+   "blocking_pairs": 0,
+   "poses_used": 3
+  },
+  "compute_s": 4.245058059692383
+ },
+ "ik_stats": [
+  {
+   "method": "qaoa",
+   "n": 24,
+   "exact": 22.773458008405917,
+   "p_opt": 0.0034446220968570238,
+   "p_opt_uniform": 0.000244140625,
+   "best": 22.773458008405917,
+   "approx": 0.6622293991583691,
+   "travel": 7.309109041687136,
+   "flips": 1,
+   "wrist_wrap": 0.48577841639584984
+  },
+  {
+   "method": "qaoa",
+   "n": 24,
+   "exact": 23.659370673094912,
+   "p_opt": 0.004385420614373073,
+   "p_opt_uniform": 0.000244140625,
+   "best": 23.659370673094912,
+   "approx": 0.6286267981468484,
+   "travel": 6.750789156711405,
+   "flips": 0,
+   "wrist_wrap": 0.0204305814812904
+  },
+  {
+   "method": "qaoa",
+   "n": 24,
+   "exact": 29.189645725786892,
+   "p_opt": 0.005403220196245095,
+   "p_opt_uniform": 0.000244140625,
+   "best": 29.189645725786892,
+   "approx": 0.6220390838770719,
+   "travel": 6.429265799956712,
+   "flips": 0,
+   "wrist_wrap": 1.5937667142702168
+  },
+  {
+   "method": "qaoa",
+   "n": 24,
+   "exact": 27.031863283988955,
+   "p_opt": 0.0026856085735267265,
+   "p_opt_uniform": 0.000244140625,
+   "best": 27.031863283988955,
+   "approx": 0.6625666901908549,
+   "travel": 7.232795777685704,
+   "flips": 0,
+   "wrist_wrap": 1.7380898717671147
+  },
+  {
+   "method": "qaoa",
+   "n": 24,
+   "exact": 27.031863283988955,
+   "p_opt": 0.002862211669282677,
+   "p_opt_uniform": 0.000244140625,
+   "best": 27.031863283988955,
+   "approx": 0.6503182994506873,
+   "travel": 7.232795777685704,
+   "flips": 0,
+   "wrist_wrap": 1.7380898717671147
+  },
+  {
+   "method": "qaoa",
+   "n": 24,
+   "exact": 27.031863283988955,
+   "p_opt": 0.0026856085735267265,
+   "p_opt_uniform": 0.000244140625,
+   "best": 27.031863283988955,
+   "approx": 0.6625666901908549,
+   "travel": 7.232795777685704,
+   "flips": 0,
+   "wrist_wrap": 1.7380898717671147
+  },
+  {
+   "method": "qaoa",
+   "n": 24,
+   "exact": 27.031863283988955,
+   "p_opt": 0.0032994668914331344,
+   "p_opt_uniform": 0.000244140625,
+   "best": 27.521464742909664,
+   "approx": 0.6351904147896313,
+   "travel": 7.273217592666892,
+   "flips": 0,
+   "wrist_wrap": 3.233659790202852
+  }
+ ],
+ "events": [
+  [
+   0.0,
+   "dish 0 (bowl, 0.85 kg) from pose N -> slot 0"
+  ],
+  [
+   123.18,
+   "base planning failed; agents near start/goal: person_A(adult) 0.97 m"
+  ],
+  [
+   123.18,
+   "navigation to the dishwasher blocked, retry 1"
+  ],
+  [
+   171.62,
+   "placed dish 0 (bowl) err 0.2 cm tilt 0.0 deg peak force 0.0 N OK"
+  ],
+  [
+   177.66,
+   "dish 3 (plate, 0.73 kg) from pose S -> slot 2"
+  ],
+  [
+   273.3,
+   "placed dish 3 (plate) err 0.5 cm tilt 0.0 deg peak force 0.0 N OK"
+  ],
+  [
+   279.08,
+   "dish 2 (deepbowl, 1.01 kg) from pose E -> slot 4"
+  ],
+  [
+   328.17,
+   "spill: tilt 10.0 deg, slosh 0.0 deg (phase align)"
+  ],
+  [
+   333.7,
+   "placed dish 2 (deepbowl) err 1.8 cm tilt 0.0 deg peak force 158.2 N OK"
+  ],
+  [
+   342.22,
+   "dish 1 (cup, 0.41 kg) from pose S -> slot 5"
+  ],
+  [
+   352.22,
+   "base planning failed; agents near start/goal: none"
+  ],
+  [
+   352.22,
+   "navigation to the table failed"
+  ],
+  [
+   352.22,
+   "dish 1: blocked where the robot stands, waiting 10 s"
+  ],
+  [
+   362.22,
+   "dish 1 (cup, 0.41 kg) from pose S -> slot 5"
+  ],
+  [
+   372.22,
+   "base planning failed; agents near start/goal: vacuum(vacuum) 0.58 m"
+  ],
+  [
+   372.22,
+   "navigation to the table failed"
+  ],
+  [
+   372.22,
+   "dish 1: blocked where the robot stands, waiting 10 s"
+  ],
+  [
+   382.22,
+   "dish 1 (cup, 0.41 kg) from pose S -> slot 5"
+  ],
+  [
+   504.02,
+   "nav ended FAILED goal (err 1.224 m)"
+  ],
+  [
+   504.02,
+   "navigation to the table failed"
+  ],
+  [
+   504.02,
+   "dish 1: will retry later"
+  ],
+  [
+   504.02,
+   "dish 1 (cup, 0.41 kg) from pose S -> slot 5"
+  ],
+  [
+   552.0,
+   "base planning failed; agents near start/goal: dog(dog) 0.92 m"
+  ],
+  [
+   552.0,
+   "navigation to the dishwasher blocked, retry 1"
+  ],
+  [
+   562.04,
+   "base planning failed; agents near start/goal: dog(dog) 0.86 m"
+  ],
+  [
+   562.04,
+   "navigation to the dishwasher blocked, retry 2"
+  ],
+  [
+   572.08,
+   "base planning failed; agents near start/goal: dog(dog) 0.97 m"
+  ],
+  [
+   572.08,
+   "navigation to the dishwasher blocked, retry 3"
+  ],
+  [
+   572.08,
+   "navigation to the dishwasher failed"
+  ]
+ ],
+ "wall_total": 1228.1971926689148
+}
