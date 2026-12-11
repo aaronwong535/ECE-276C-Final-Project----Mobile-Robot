@@ -4,14 +4,13 @@
 model for carrying, at a decision rate quantum hardware can live with.**
 ECE 276C final project (Prof. Michael Yip), Aaron Huang.
 
-**Presentation video:** [youtu.be/JBO17fPlZsg](https://youtu.be/JBO17fPlZsg) (2 min 50 s, narrated) ·
-**Paper:** [`paper.pdf`](../paper.pdf)
+**Presentation video:** [youtu.be/JBO17fPlZsg](https://youtu.be/JBO17fPlZsg) (2 min 50 s, narrated)
 
 [![Presentation video on YouTube](https://img.youtube.com/vi/JBO17fPlZsg/hqdefault.jpg)](https://youtu.be/JBO17fPlZsg)
 
 This repository implements the November 17, 2026 proposal *"Learned-Manifold Motion Planning
 and Quantum Optimization for a Mobile Manipulator Clearing a Dining Table into a Dishwasher"*
-with three requested changes:
+([`ECE276C_Proposal_Huang.pdf`](ECE276C_Proposal_Huang.pdf)) with three requested changes:
 
 | # | Change | What it became in the system |
 |---|---|---|
@@ -24,10 +23,8 @@ circuits. QAOA and the quantum kernel are simulated exactly (state vectors); [`m
 checks and transpiles the same circuits for IBM Heron and can run them on a noise model or on an
 IBM Quantum account.
 
-**Course requirements and lectures.** The project follows the ECE 276C project description:
-the output is a control action (base velocity and arm torque commands), every improvement is
-compared against a baseline taught in class, and the deliverables are the 4-page IEEE paper
-([`paper.pdf`](../paper.pdf)), the 2-3 minute narrated video ([on YouTube](https://youtu.be/JBO17fPlZsg)) and this code. The table maps each
+**Course requirements and lectures.** The project follows the ECE 276C project description: the output is a control action (base velocity and arm torque commands), every improvement is
+compared against a baseline taught in class, and the deliverables are the 4-page IEEE paper, the 2-3 minute narrated video ([on YouTube](https://youtu.be/JBO17fPlZsg)) and this code. The table maps each
 component to the lecture it builds on; the notation in the paper and below follows the slides.
 
 | component | baseline (from class) | lecture | improvement tested here |
@@ -46,7 +43,6 @@ component to the lecture it builds on; the notation in the paper and below follo
 
 | file | what it is |
 |---|---|
-| [`paper.pdf`](../paper.pdf) (one folder up, next to this repository) | 4-page IEEE conference paper (IEEEtran): introduction and background, baseline and new methods, results (including the IBM hardware run), discussion and next steps (quantum multi-agent control for robot teams), references |
 | [presentation video on YouTube](https://youtu.be/JBO17fPlZsg) | 2 min 50 s narrated video (1280x720): task, baseline methods, the three improvements with their equations, the rate change, the comparison results, the IBM hardware results and the next step |
 | [`figures/fig9_e6_hardware.png`](figures/fig9_e6_hardware.png), [`figures/circuits/`](figures/circuits/) | the IBM hardware study (E6) and pictures of every circuit: block overview, every gate, and what the QPU ran |
 | [`figures/video_F_L1_s1_50Hz.mp4`](figures/video_F_L1_s1_50Hz.mp4) | one complete recorded run (configuration F, layout 1, 50 Hz) at 4x speed with a status overlay and a top-view map |
@@ -810,15 +806,12 @@ python main.py --plan                                    # the same with today's
 python main.py                                           # the hardware study (about 2 QPU-minutes; asks first)
 python main.py --retrieve                                # collect the last submission (no new QPU time)
 python main.py --backend fake                            # the whole study on the three QPUs' noise models
-
-# recorded run: saves the rendered frames and the log to results/frames_F_L1_s1_50Hz.pkl
-python scripts/run_e1.py --record F:1:50 --seed 1
 ```
 
-The finished recording of that run is [`figures/video_F_L1_s1_50Hz.mp4`](figures/video_F_L1_s1_50Hz.mp4).
-The paper ([`paper.pdf`](../paper.pdf)) and the narrated presentation
-([YouTube](https://youtu.be/JBO17fPlZsg)) are kept outside this repository, so their build
-scripts are not included.
+The recorded run (configuration F, layout 1, seed 1, 50 Hz) is
+[`figures/video_F_L1_s1_50Hz.mp4`](figures/video_F_L1_s1_50Hz.mp4), with its metrics in
+[`results/F_L1_s1_50Hz.json`](results/F_L1_s1_50Hz.json). The narrated presentation is
+[on YouTube](https://youtu.be/JBO17fPlZsg).
 
 ## 9. Repository map
 
@@ -840,5 +833,5 @@ scripts are not included.
 | [`data/`](data/) | trained score networks, MPNet weights, residual data and GPs |
 | [`results/`](results/), [`figures/`](figures/) | outputs |
 | [`figures/circuits/`](figures/circuits/) | every hardware circuit: block overview, logical circuit, and the transpiled circuit the QPU ran |
-| [`../paper.pdf`](../paper.pdf) | the paper (outside this repository) |
 | [youtu.be/JBO17fPlZsg](https://youtu.be/JBO17fPlZsg) | the narrated presentation video |
+| [`ECE276C_Proposal_Huang.pdf`](ECE276C_Proposal_Huang.pdf) | the November 17, 2026 project proposal |
